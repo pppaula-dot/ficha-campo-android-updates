@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "30",
-  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v30/v30_instalador_acompanhamento.apk",
-  "sha256": "2a2c68a4531232244c7644404a79734c5eb14c70c63486f232c8577793baf55b",
-  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V30: capa de abertura, botão de avisos e boas práticas, botão Compartilhar vistoria com o mapa (KMZ) junto no pacote, logos das empresas e relatório em PDF opcional (em melhoria). Mantém o carimbo opcional, o salvamento automático e a exportação do mapa."
+  "versionCode": 50,
+  "versionName": "31",
+  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v31/v31_instalador_acompanhamento.apk",
+  "sha256": "49a4faea2bc853b8967e44d0161d5f6f7e02c1922f9a012b32a4ee42233f3bf2",
+  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V31: botão Anexar documento (imagem, PDF, planilha e outros) ao lado de cada botão de foto, com as imagens aparecendo no relatório como fotos; assinatura com o dedo. Mantém tudo da V30."
 }
