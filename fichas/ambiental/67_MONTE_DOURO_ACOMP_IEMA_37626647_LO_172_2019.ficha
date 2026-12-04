@@ -1,0 +1,1227 @@
+{
+  "schema_version": "1.1",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "monte_d_ouro_mineracao_ltda_37626647_896_328_2006_l_o_172_2019",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA AMBIENTAL",
+  "revision": "conversao-2026-10-02-r02-checkbox-corrigido",
+  "profile": "ACOMPANHAMENTO_AMBIENTAL",
+  "source": {
+    "filename": "MONTE D´OURO - FICHA ACOMPANHAMENTO - IEMA 37626647 - 12-2019.doc",
+    "sha256": "a67384ca16b923b86c8dde47c828fa1c1bcdccaa029b74f932859a7140a7052a",
+    "conversion_basis": "documento-fonte enviado pela usuária; condicionantes mantidas como texto, sem checkbox indevido"
+  },
+  "enterprise": {
+    "company": "MONTE D’ OURO MINERAÇÃO LTDA.",
+    "locality": "CÓRREGO FORTALEZA",
+    "municipality": "NOVA VENÉCIA-ES",
+    "processes": [
+      {
+        "type": "IEMA",
+        "number": "37626647"
+      },
+      {
+        "type": "ANM",
+        "number": "896.328/2006"
+      }
+    ],
+    "license": "L.O. 172/2019",
+    "utm": "",
+    "substance": "",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "responsible",
+      "label": "Encarregado",
+      "type": "text"
+    },
+    {
+      "id": "inside_iema",
+      "label": "O empreendimento está dentro da área de intervenção determinada pelo IEMA?",
+      "type": "single_choice",
+      "options": [
+        "Sim",
+        "Não"
+      ]
+    },
+    {
+      "id": "inside_anm",
+      "label": "A frente de lavra está dentro da Reserva Medida do ANM?",
+      "type": "single_choice",
+      "options": [
+        "Sim",
+        "Não"
+      ]
+    },
+    {
+      "id": "occurrence",
+      "label": "Ocorrência",
+      "type": "single_choice",
+      "options": [
+        "Matacão",
+        "Rocha",
+        "Capeado"
+      ]
+    },
+    {
+      "id": "occurrence_other",
+      "label": "Ocorrência — outro",
+      "type": "text"
+    },
+    {
+      "id": "substance_visit",
+      "label": "Substância",
+      "type": "single_choice",
+      "options": [
+        "Mármore",
+        "Calcita",
+        "Brita",
+        "Granito"
+      ]
+    },
+    {
+      "id": "substance_other",
+      "label": "Substância — outra",
+      "type": "text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cond_01",
+      "number": "01",
+      "title": "CONDICIONANTE Nº 01",
+      "items": [
+        {
+          "id": "cond_01_texto",
+          "text": "Esta licença foi concedida em face da Portaria de Lavra nº. 49/2009 e refere-se às atividades de extração da substância mineral granito em afloramento de maciço rochoso na localidade de Córrego Fortaleza - zona rural - Nova Venécia/ES, em área útil de 84,5 ha. Cópia desta licença deverá ser encaminhada à ANM.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_01_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_01_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_01_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_02",
+      "number": "02",
+      "title": "CONDICIONANTE Nº 02",
+      "items": [
+        {
+          "id": "cond_02_texto",
+          "text": "A área útil licenciada está delimitada por um polígono de 32 (trinta e dois) vértices, cujos pontos têm as seguintes coordenadas UTM em SIRGAS 2000: V1- 321591 / 7929103, V2- 321599 / 7929079, V3- 321586 / 7929040, V4- 321451 / 7928991, V5- 321484 / 7928961, V6- 321476 / 7928968, V7- 321522 / 7929024, V8- 321480 / 7929069, V9- 321390 / 7929098, V10- 321336 / 7929056, V11- 321194 / 7929115, V12- 321183/ 7929145, V13- 321095 / 7929192, V14 - 321093 / 7929275, V15 - 320703 / 7929094, V16 - 320701 / 7929605, V17 - 320801 / 7929957, V18 - 321086 / 7930038, V19 - 321208 / 7929995, V20 - 321253 / 7929941, V21- 321264 / 7930000, V22- 321405 / 7929959, V23- 321690 / 7930087, V24- 321850 / 7930026, V25- 321857 / 7929532, V26- 321718 / 7929569, V27- 321521 / 7929526, V28- 321513 / 7929429, V29- 321517 / 7929301, V30- 321505 / 7929200, V31- 321475 / 7929094 E V32- 321539 / 7929020.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_02_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_02_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_02_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_03",
+      "number": "03",
+      "title": "CONDICIONANTE Nº 03",
+      "items": [
+        {
+          "id": "cond_03_texto",
+          "text": "Anexar junto a esta LO planta de detalhe da área licenciada que conste dos vértices descritos anteriormente para efeitos de fiscalização.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_03_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_03_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_03_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_04",
+      "number": "04",
+      "title": "CONDICIONANTE Nº 04",
+      "items": [
+        {
+          "id": "cond_04_texto",
+          "text": "Esta LO está vinculada à LP nº 103/2019, concedida para a jazida inserida na poligonal minerária nº. 896.328/2006 e obtida por meio do Processo administrativo IEMA nº 40262340. Para eventual requerimento de ampliação das frentes de lavra existentes, a LP deverá estar válida, devendo a empresa requerer, se necessário, a renovação da LP 120 (cento e vinte) dias antes do seu vencimento.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_04_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_04_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_04_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_05",
+      "number": "05",
+      "title": "CONDICIONANTE Nº 05",
+      "items": [
+        {
+          "id": "cond_05_texto",
+          "text": "A área possui 5 (cinco) frentes de lavra localizadas pelas coordenadas UTM 24K: F1- 321247 / 7929538, F2- 321142 / 7929506, F3- 321069 / 7929583, F4- 321366 / 7929723 e F5- 321731 / 7929697 (SIRGAS 2000).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_05_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_05_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_05_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_06",
+      "number": "06",
+      "title": "CONDICIONANTE Nº 06",
+      "items": [
+        {
+          "id": "cond_06_texto",
+          "text": "Comprovar a Outorga/Certidão de dispensa, com cópia atualizada, para o ponto de captação localizado nas coordenadas UTM 24K: 321605 / 7929231 (SIRGAS 2000). Atentar para as recomendações estabelecidas nas resoluções editadas pela AGERH durante o período de crise hídrica, que implicam nos cenários de alerta ou de atenção; Prazo 60 (sessenta) dias.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_06_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_06_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_06_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_07",
+      "number": "07",
+      "title": "CONDICIONANTE Nº 07",
+      "items": [
+        {
+          "id": "cond_07_texto",
+          "text": "Apresentar em complementação aos programas propostos, Programa de Controle Medico e Saúde Ocupacional, Plano de emergência, resgate e salvamento, Plano de trânsito e sinalização e Plano de fechamento da mina. Prazo 60 (sessenta) dias.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_07_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_07_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_07_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_08",
+      "number": "08",
+      "title": "CONDICIONANTE Nº 08",
+      "items": [
+        {
+          "id": "cond_08_texto",
+          "text": "Apresentar complementação de projeto de medida compensatória, pelos danos não mitigáveis causados pelas atividades de lavra, contemplando uma área equivalente à área requerida para licenciamento, contendo planta de detalhe e memorial descritivo, com delimitação do polígono, georreferenciado em UTM Datum SIRGAS 2000. A área sugerida é a das duas nascentes existentes no polígono requerido e o curso hídrico subsequente. Prazo 60 (sessenta) dias.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_08_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_08_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_08_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_09",
+      "number": "09",
+      "title": "CONDICIONANTE Nº 09",
+      "items": [
+        {
+          "id": "cond_09_texto",
+          "text": "Considerando a existência de fragmentos de vegetação nativa no entorno da área útil licenciada, deverá ser apresentado Estudo de Fauna, devendo constar diagnóstico, caracterização, metodologia dos registros dos dados primários, curva de suficiência amostral para os grupos estudados, possíveis impactos e respectivas medidas mitigadoras e/ou compensatórias para os impactos sobre a fauna silvestre. Atentar-se para a necessidade (ou não) de obtenção da Autorização de Manejo de Fauna silvestre, conforme disposto na Instrução Normativa do IEMA (IN) nº 008/2013. Prazo 120 (cento e vinte) dias.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_09_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_09_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_09_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_10",
+      "number": "10",
+      "title": "CONDICIONANTE Nº 10",
+      "items": [
+        {
+          "id": "cond_10_texto",
+          "text": "A atividade de lavra deverá ocorrer apenas na área útil licenciada e inserida na poligonal minerária da titular, com planejamento de ataque e formação de bancadas, visando uma explotação racional, uma adequada conformação topográfica, constante redução de rejeitos e a geração de condições potenciais para revegetação da área concomitante ao avanço da frente de lavra.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_10_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_10_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_10_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_11",
+      "number": "11",
+      "title": "CONDICIONANTE Nº 11",
+      "items": [
+        {
+          "id": "cond_11_texto",
+          "text": "Remover e armazenar em local plano, em leiras ou pilhas individuais, protegidas contra processos erosivos e sem sofrer compactação, a camada superficial de solo resultante das intervenções no terreno, inclusive na preparação do avanço do depósito de rejeitos, para posterior uso na recuperação da área degradada.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_11_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_11_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_11_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_12",
+      "number": "12",
+      "title": "CONDICIONANTE Nº 12",
+      "items": [
+        {
+          "id": "cond_12_texto",
+          "text": "Segregar e estocar os fragmentos regulares de rocha com potencial de aproveitamento futuro decorrente dos avanços e disponibilidades tecnológicas, e utilizá-los também na delimitação e estruturação do depósito de rejeitos/estéreis, e de demais áreas instáveis.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_12_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_12_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_12_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_13",
+      "number": "13",
+      "title": "CONDICIONANTE Nº 13",
+      "items": [
+        {
+          "id": "cond_13_texto",
+          "text": "O solo utilizado para apoio operacional na derrubada de prancha, e outros fins, deverá ser obtido preferencialmente através de escavações no terreno (visando geração de mais espaço para deposição dos rejeitos/estéreis), do decapeamento e dos sedimentos oriundos das limpezas das caixas secas e bacias de sedimentação. Evitar as escavações instáveis em barrancos.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_13_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_13_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_13_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_14",
+      "number": "14",
+      "title": "CONDICIONANTE Nº 14",
+      "items": [
+        {
+          "id": "cond_14_texto",
+          "text": "Manter e aperfeiçoar o sistema de drenagem eficiente e integrado (caixas secas, valetas, bacias, drenos e decantadores) nas vias de acesso, praças de trabalho, depósitos de rejeitos e depósitos de camada orgânica.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_14_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_14_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_14_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_15",
+      "number": "15",
+      "title": "CONDICIONANTE Nº 15",
+      "items": [
+        {
+          "id": "cond_15_texto",
+          "text": "O piso da praça de manobras, pátios de estocagem de blocos e os acessos internos deverão ter inclinação suave para o interior da mesma, direcionando as águas pluviais para o sistema de drenagem implantado.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_15_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_15_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_15_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_16",
+      "number": "16",
+      "title": "CONDICIONANTE Nº 16",
+      "items": [
+        {
+          "id": "cond_16_texto",
+          "text": "Os rejeitos/estéreis deverão ser reduzidos e dispostos de forma estruturada, com arranjo em patamares e parâmetros técnicos construtivos que assegurem estabilidade, drenabilidade, harmonia topográfica e condições favoráveis revegetação, ocupando áreas que estejam previamente delimitadas preferencialmente com uma leira de blocos.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_16_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_16_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_16_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_17",
+      "number": "17",
+      "title": "CONDICIONANTE Nº 17",
+      "items": [
+        {
+          "id": "cond_17_texto",
+          "text": "Promover a imediata regularização topográfica e revegetação de taludes de corte formados em virtude da abertura de acessos, além de demais taludes que possuam solo exposto propício à erosão, mesmo que temporariamente.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_17_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_17_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_17_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_18",
+      "number": "18",
+      "title": "CONDICIONANTE Nº 18",
+      "items": [
+        {
+          "id": "cond_18_texto",
+          "text": "As áreas de vivência e servidões de mina (escritório, banheiros e refeitório) a serem construídos, deverão conter um sistema eficiente de tratamento de efluentes que conste de fossa séptica, filtro anaeróbio, sumidouro e caixa de gordura, em conformidade com as normas técnicas da ABNT, além das condições mínimas necessárias de saúde, higiene e segurança.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_18_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_18_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_18_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_19",
+      "number": "19",
+      "title": "CONDICIONANTE Nº 19",
+      "items": [
+        {
+          "id": "cond_19_texto",
+          "text": "A manutenção e abastecimento de máquinas e equipamentos deverão manter a sua instalação sobre bases impermeabilizadas, com dispositivos de proteção para não ocorrer contaminação do solo por óleos e graxas e com direcionamento para o Sistema SAO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_19_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_19_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_19_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_20",
+      "number": "20",
+      "title": "CONDICIONANTE Nº 20",
+      "items": [
+        {
+          "id": "cond_20_texto",
+          "text": "Acondicionar e destinar adequadamente, lixos, sucatas, pneus e outros resíduos gerados pela atividade, dando especial atenção ao material passível de reciclagem, zelando assim, pela higiene, segurança, proteção ambiental e aspecto visual da região.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_20_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_20_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_20_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_21",
+      "number": "21",
+      "title": "CONDICIONANTE Nº 21",
+      "items": [
+        {
+          "id": "cond_21_texto",
+          "text": "Dispor de documento que comprove a destinação final adequada para os resíduos sólidos, além de óleos e graxas do empreendimento, incluindo-se os eventuais volumes de solo recolhidos em função de ocorrência de derramamento, mantendo este documento na área de servidão da mina para efeitos de fiscalização.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_21_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_21_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_21_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_22",
+      "number": "22",
+      "title": "CONDICIONANTE Nº 22",
+      "items": [
+        {
+          "id": "cond_22_texto",
+          "text": "Todo fragmento florestal existente no entorno da área útil deverá ser preservado. Qualquer supressão somente poderá ocorrer com autorização prévia do IEMA quanto à fauna e do IDAF quanto a flora, devendo cópia da autorização do IDAF ser encaminhada ao IEMA no prazo de até 30 (trinta) dias após expedição.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_22_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_22_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_22_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_23",
+      "number": "23",
+      "title": "CONDICIONANTE Nº 23",
+      "items": [
+        {
+          "id": "cond_23_texto",
+          "text": "Enriquecer, ampliar e monitorar a recomposição da cortina vegetal, adotando-se preferencialmente essências nativas da região, como forma de minimizar o impacto visual da lavra.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_23_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_23_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_23_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_24",
+      "number": "24",
+      "title": "CONDICIONANTE Nº 24",
+      "items": [
+        {
+          "id": "cond_24_texto",
+          "text": "Promover palestra sobre as condicionantes desta licença para todos os funcionários e empreiteiros que atuam na área licenciada. Comprovar a palestra com Relatório fotográfico e conteúdo da capacitação junto ao Relatório Anual de Atividades.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_24_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_24_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_24_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_25",
+      "number": "25",
+      "title": "CONDICIONANTE Nº 25",
+      "items": [
+        {
+          "id": "cond_25_texto",
+          "text": "O transporte por vias públicas do minério produzido deverá atender às normas de transporte de cargas, independentemente de este transporte ser ou não terceirizado. Tais normas são estabelecidas pelos órgãos competentes, tais como DNIT e DER. Para o transporte, também deverão ser adotadas medidas que evitem a emissão de material particulado.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_25_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_25_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_25_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_26",
+      "number": "26",
+      "title": "CONDICIONANTE Nº 26",
+      "items": [
+        {
+          "id": "cond_26_texto",
+          "text": "Possuir manifestação do Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN) quanto a implantação do empreendimento (área de ampliação), antes de qualquer intervenção na área licenciada ambientalmente. Manter a manifestação junto desta licença para fins de fiscalização.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_26_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_26_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_26_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_27",
+      "number": "27",
+      "title": "CONDICIONANTE Nº 27",
+      "items": [
+        {
+          "id": "cond_27_texto",
+          "text": "Apresentar ART de execução da lavra, devendo tal atividade ser confiada a profissional devidamente habilitado. Prazo 30 (trinta) dias.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_27_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_27_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_27_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_28",
+      "number": "28",
+      "title": "CONDICIONANTE Nº 28",
+      "items": [
+        {
+          "id": "cond_28_texto",
+          "text": "Atualizar as informações da placa informativa fixada na entrada do empreendimento com o número desta LO. Prazo 30 (trinta) dias.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_28_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_28_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_28_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_29",
+      "number": "29",
+      "title": "CONDICIONANTE Nº 29",
+      "items": [
+        {
+          "id": "cond_29_texto",
+          "text": "Apresentar, anualmente, em pasta própria, Relatório fotográfico e descritivo, mostrando a evolução comparativa das atividades de lavra, como também das medidas compensatórias, de recuperação e minimização executadas, incluindo o cumprimento de todas condicionantes estabelecidas nesta licença. Todas as fotos deverão ser em cores, nítidas, possuir legenda e o alvo deve ser capturado a uma distância mínima capaz de ser identificado no contexto da área.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_29_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_29_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_29_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_30",
+      "number": "30",
+      "title": "CONDICIONANTE Nº 30",
+      "items": [
+        {
+          "id": "cond_30_texto",
+          "text": "Informar previamente qualquer alteração no projeto PCA/PRAD concebido, e, se for o caso, apresentar novo projeto concernente às modificações, que deverá passar por avaliação e deferimento prévio neste instituto.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_30_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_30_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_30_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_31",
+      "number": "31",
+      "title": "CONDICIONANTE Nº 31",
+      "items": [
+        {
+          "id": "cond_31_texto",
+          "text": "Caso haja a paralisação temporária das atividades, a empresa deverá implantar e manter em bom funcionamento as medidas de controle e mitigação de impactos ambientais, tais como sistema de drenagem, revegetação de depósitos e taludes e monitoramento das áreas recuperadas. Apresentar semestralmente Relatório fotográfico detalhado demonstrando as ações adotadas para a manutenção e estabilidade da área, durante o período de paralisação temporária.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_31_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_31_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_31_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_35",
+      "number": "35",
+      "title": "CONDICIONANTE Nº 35",
+      "items": [
+        {
+          "id": "cond_35_texto",
+          "text": "Apresentar folha original de publicação tornando pública a obtenção da licença de operação, em jornal de grande circulação no local de abrangência da atividade licenciada e ainda no Diário Oficial do Estado. Prazo 30 (trinta) dias. Condicionantes Nos 32, 33, 34, 36, 37, 38, 39, 40 e 41 - INFORMATIVAS. Se não conforme, descrever a situação:",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_35_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_35_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_35_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "tecnico",
+      "label": "Técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido_1",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ]
+}

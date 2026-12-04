@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "mbc_materiais_basicos_para_construcao_ltda__832_058_1997_830_864_2009__geral__7a0e1f12",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA 2026",
+  "revision": "conversao-2026-09-10-r01",
+  "profile": "MBC_BRITAGEM",
+  "source": {
+    "filename": "MBC -FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA 2026 - BRITA-832.058-97(1).docx",
+    "sha256": "7a0e1f1293841912198efcc0537e00408cc97b386d2bb06e1ec6f218aac50394",
+    "header_snapshot": [
+      "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA 2026",
+      "Empresa: MBC MATERIAIS BÁSICOS PARA CONSTRUÇÃO LTDA.",
+      "Localidade: Fazenda Lagoa, Serra da Boa Vista – Zona Rural Município: São Geraldo/MG",
+      "ANM: 832.058/1997 / 830.864/2009 UTM: E=_______________ / N=_______________",
+      "Data: ____/____/2026 Encarregado: __________________________Substância: Brita____",
+      "Resp. Técnico:______________________________ Data:_____/_____/_____ Recebido:_______________________________",
+      "RIO-MINAS GEOLOGIA LTDA. - Rua Jerônimo Ribeiro, 174 - Alto Amarelo - CEP 29.304-374 - Caixa Postal 511 - Cachoeiro de Itapemirim - ES - Tel.: (28) 3526 6650 - WhatsApp: (28) 99929-7022"
+    ],
+    "conversion_basis": "documento-fonte enviado pela usuária"
+  },
+  "enterprise": {
+    "company": "MBC MATERIAIS BÁSICOS PARA CONSTRUÇÃO LTDA.",
+    "locality": "Fazenda Lagoa, Serra da Boa Vista – Zona Rural",
+    "municipality": "São Geraldo/MG",
+    "processes": [
+      {
+        "type": "ANM",
+        "number": "832.058/1997"
+      },
+      {
+        "type": "ANM",
+        "number": "830.864/2009"
+      }
+    ],
+    "license": "",
+    "utm": "",
+    "substance": "Brita",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "foreman",
+      "label": "Encarregado",
+      "type": "text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acessos",
+      "number": "1",
+      "title": "VIAS DE ACESSO",
+      "items": [
+        {
+          "id": "acesso_01",
+          "text": "Boas condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_02",
+          "text": "Regulares condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_03",
+          "text": "Precária, não permitindo o acesso.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_04",
+          "label": "Recomendações",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "drenagem",
+      "number": "2",
+      "title": "SISTEMA DE DRENAGEM",
+      "items": [
+        {
+          "id": "drain_01",
+          "label": "Bacia de decantação",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_02",
+          "label": "Calha(s) coletora(s)",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_03",
+          "label": "Caixas Secas",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_04",
+          "label": "Cordão de contorno",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_05",
+          "label": "Inclinação da Praça",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_06",
+          "label": "Leira de Contenção",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_07",
+          "label": "Outro",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aparencia",
+      "number": "3",
+      "title": "APARÊNCIA GERAL (LIXO, SUCATAS, RESÍDUOS, EMBALAGENS etc.)",
+      "items": [
+        {
+          "id": "aparencia_01",
+          "text": "A lavra se encontra em condições adequadas de limpeza e com boa aparência geral.",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_02",
+          "text": "Armazenar os resíduos em local adequado (baias com piso impermeável e cobertura).",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_03",
+          "text": "Oficina pendente de SSAO/área impermeável insuficiente.",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_04",
+          "text": "Instalar pontos de coleta seletiva na área de intervenção do empreendimento.",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_05",
+          "text": "Recolher lixo, sucatas, EPI’s e embalagens de insumos dispersos pela lavra.",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "taludes",
+      "number": "4",
+      "title": "ESTABILIDADE DE TALUDES",
+      "items": [
+        {
+          "id": "talude_01",
+          "text": "Blocos soltos",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_02",
+          "text": "Isolar as bordas",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_03",
+          "text": "Inclinação negativa",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_04",
+          "text": "Material terroso no topo",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_05",
+          "text": "Risco de queda de blocos",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_06",
+          "text": "Surgência de água",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_07",
+          "text": "Laudo de Estabilidade vencido/ausente",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_08",
+          "label": "Recomendações Gerais",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "number": "5",
+      "title": "EQUIPAMENTOS (ESCAVADEIRA, CARREGADEIRA, CAMINHÃO, ROMPEDOR, ETC.)____",
+      "items": [
+        {
+          "id": "equip_01",
+          "text": "6. UNIDADE DE BRITAGEM",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "britagem",
+      "number": "6",
+      "title": "",
+      "items": [
+        {
+          "id": "britagem_01",
+          "text": "Escada(s)",
+          "type": "checkbox"
+        },
+        {
+          "id": "britagem_02",
+          "text": "Não possuem ou estão irregulares:",
+          "type": "checkbox"
+        },
+        {
+          "id": "britagem_03",
+          "text": "Guarda-corpo/corrimão Rodapé Espelho entre os degraus",
+          "type": "checkbox"
+        },
+        {
+          "id": "escadas",
+          "label": "Passarela(s)",
+          "type": "multi_choice",
+          "options": [
+            "Guarda-corpo/corrimão",
+            "Guarda-corpo",
+            "Rodapé"
+          ]
+        },
+        {
+          "id": "passarelas",
+          "label": "7. EXPLOSIVOS",
+          "type": "multi_choice",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "explosivos",
+      "number": "7",
+      "title": "EXPLOSIVOS",
+      "items": [
+        {
+          "id": "exp_utiliza",
+          "label": "EXPLOSIVOS",
+          "type": "single_choice",
+          "options": [
+            "Utiliza",
+            "Não utiliza"
+          ]
+        },
+        {
+          "id": "exp_01",
+          "text": "9. SEGURANÇA DO TRABALHO",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paiois",
+      "number": "8",
+      "title": "PAIÓIS",
+      "items": [
+        {
+          "id": "paiol_possui",
+          "label": "PAIÓIS",
+          "type": "single_choice",
+          "options": [
+            "Possui",
+            "Não possui"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seguranca",
+      "number": "9",
+      "title": "",
+      "items": [
+        {
+          "id": "seg_01",
+          "text": "10. PLACA DE IDENTIFICAÇÃO",
+          "type": "checkbox"
+        },
+        {
+          "id": "seg_02",
+          "text": "11. OBSERVAÇÕES",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "placa_id",
+      "number": "10",
+      "title": "PLACA DE IDENTIFICAÇÃO",
+      "items": [
+        {
+          "id": "texto",
+          "label": "PLACA DE IDENTIFICAÇÃO",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "obs",
+      "number": "11",
+      "title": "OBSERVAÇÕES",
+      "items": [
+        {
+          "id": "texto",
+          "label": "OBSERVAÇÕES",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "resp_tecnico",
+      "label": "Resp. Técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido",
+      "label": "Recebido",
+      "type": "signature_block"
+    }
+  ],
+  "notes": [
+    "Texto técnico mantido conforme o documento-fonte; campos estruturados apenas para permitir preenchimento no aplicativo."
+  ],
+  "report_policy": {
+    "client_report": {
+      "include_current_visit_only": true,
+      "exclude_internal_history": true,
+      "photo_policy": "PENDENTE_DE_VALIDACAO_COM_ENGENHEIROS"
+    },
+    "preserve_source_wording": true
+  },
+  "storage_policy": {
+    "retain_data_on_app_update": true,
+    "update_must_be_non_destructive": true
+  }
+}

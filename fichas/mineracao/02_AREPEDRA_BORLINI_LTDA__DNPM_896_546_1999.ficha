@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "arepedra_borlini_ltda__896_546_1999__geral__444fdebd",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA-2026",
+  "revision": "conversao-2026-09-10-r01",
+  "profile": "LAVRA_SIMPLIFICADA",
+  "source": {
+    "filename": "AREPEDRA- 896.546-1999 - FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA.docx",
+    "sha256": "444fdebde19c78dba24cf5e45a5913a5d17464bc24c8534470b312a1943b82c9",
+    "header_snapshot": [
+      "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA-2026",
+      "Empresa: AREPEDRA BORLINI LTDA.",
+      "Localidade: Município: LINHARES -ES",
+      "DNPM: 896.546/1999 UTM: ______________________________________________",
+      "Data: ___/___/____ Encarregado: ______________________ Substância: AREIA",
+      "Técnico: ______________________ Ass.: ____________________ Data: _______________",
+      "Recebido por: _______________________________________ Ass.:________________________"
+    ],
+    "conversion_basis": "documento-fonte enviado pela usuária"
+  },
+  "enterprise": {
+    "company": "AREPEDRA BORLINI LTDA.",
+    "locality": "",
+    "municipality": "LINHARES -ES",
+    "processes": [
+      {
+        "type": "DNPM",
+        "number": "896.546/1999"
+      }
+    ],
+    "license": "",
+    "utm": "",
+    "substance": "AREIA",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "foreman",
+      "label": "Encarregado",
+      "type": "text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acessos",
+      "number": "1",
+      "title": "ACESSOS",
+      "items": [
+        {
+          "id": "acesso_01",
+          "text": "Boas condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_02",
+          "text": "Regulares condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_03",
+          "text": "Precária, não permitindo o acesso.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_04",
+          "text": "Não estavam e/ou são umidificados.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_05",
+          "text": "Largura da(s) via(s) < 1,5x a largura do maior veículo.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_06",
+          "text": "Leira com altura < 0,5x o diâmetro do pneu maior veículo.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_07",
+          "text": "Não existem pontos de ultrapassagem (baias).",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_08",
+          "label": "Outro",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "drenagem",
+      "number": "2",
+      "title": "SISTEMA DE DRENAGEM",
+      "items": [
+        {
+          "id": "drain_01",
+          "label": "Bacia de decantação",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_02",
+          "label": "Calha(s) coletora(s)",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_03",
+          "label": "Caixas Secas",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_04",
+          "label": "Cordão de contorno",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_05",
+          "label": "Inclinação da Praça",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frente",
+      "number": "3",
+      "title": "FRENTE DE LAVRA",
+      "items": [
+        {
+          "id": "frente_01",
+          "text": "EPI’s, sucatas e embalagens de insumos dispersos.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_02",
+          "text": "Trabalhador(es) sem fazer uso adequado dos EPI’s.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_03",
+          "text": "Não havia ou em quantidade insuficiente, proteção contra radiação UV (guarda-sol e/ou abrigo móvel).",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_04",
+          "text": "Ausência de placas de sinalização na pedreira.",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "number": "4",
+      "title": "EQUIPAMENTOS",
+      "items": [
+        {
+          "id": "equip_01",
+          "text": "Não protegem os operadores da exposição ao sol, chuva e/ou a refrigeração da cabine não funciona.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_02",
+          "text": "Transporte irregular de pessoas em equipamento (escavadeira, carregadeira, caçamba, carroceira e etc.).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_03",
+          "text": "Não têm indicação da capacidade de carga e/ou velocidade máxima no(s) seu(s) corpo(s).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_04",
+          "text": "Não possuem extintor de incêndio preso a um suporte devidamente fixado(s) no(s) seu(s) corpo(s).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_05",
+          "text": "Manutenção realizada em local inadequado.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_06",
+          "label": "Apresentava(m) vazamento(s) de óleo",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_07",
+          "label": "Não emitia(m) sinalização sonora",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_08",
+          "label": "Parte(s) móvel(is) sem proteção",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_09",
+          "label": "Pneus em más condições",
+          "type": "text_with_checkbox"
+        }
+      ]
+    },
+    {
+      "id": "taludes",
+      "number": "5",
+      "title": "ESTABILIDADE DO(S) TALUDE(S)",
+      "items": [
+        {
+          "id": "talude_01",
+          "text": "Boas condições",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_02",
+          "text": "Inclinação negativa",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_03",
+          "text": "Capeado solto",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_04",
+          "text": "Risco de escorregamento",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_05",
+          "label": "Recomendações",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "obs",
+      "number": "6",
+      "title": "OBSERVAÇÕES / SUGESTÕES",
+      "items": [
+        {
+          "id": "texto",
+          "label": "OBSERVAÇÕES / SUGESTÕES",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "prov",
+      "number": "7",
+      "title": "PROVIDÊNCIAS IMEDIATAS",
+      "items": [
+        {
+          "id": "texto",
+          "label": "PROVIDÊNCIAS IMEDIATAS",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "tecnico",
+      "label": "Técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ],
+  "notes": [
+    "Texto técnico mantido conforme o documento-fonte; campos estruturados apenas para permitir preenchimento no aplicativo."
+  ],
+  "report_policy": {
+    "client_report": {
+      "include_current_visit_only": true,
+      "exclude_internal_history": true,
+      "photo_policy": "PENDENTE_DE_VALIDACAO_COM_ENGENHEIROS"
+    },
+    "preserve_source_wording": true
+  },
+  "storage_policy": {
+    "retain_data_on_app_update": true,
+    "update_must_be_non_destructive": true
+  }
+}

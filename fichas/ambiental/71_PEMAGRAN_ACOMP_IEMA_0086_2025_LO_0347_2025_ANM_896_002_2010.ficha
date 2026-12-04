@@ -1,0 +1,1647 @@
+{
+  "schema_version": "1.1",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "pemagran_mineracao_s_a_0086_2025_896_002_2010_l_o_0347_2025_vencimento_06_08_2031",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA AMBIENTAL",
+  "revision": "conversao-2026-12-04-r01",
+  "profile": "ACOMPANHAMENTO_AMBIENTAL",
+  "source": {
+    "filename": "PEMAGRAN - FICHA ACOMPANHAMENTO - IEMA 000000086 - 2025-896.002-10.docx",
+    "sha256": "6ebdb966c977e5c46b8da62f9eb29eb6b7527554e26cbdfc3f38189abca34b76",
+    "conversion_basis": "documento-fonte enviado pela usuária; condicionantes mantidas como texto, sem checkbox indevido"
+  },
+  "enterprise": {
+    "company": "PEMAGRAN MINERAÇÃO S/A.",
+    "locality": "LOCALIDADE DE LAGOA PRETA X ALTO BANANAL, S/N, VILA NOVA DE BANANAL",
+    "municipality": "BAIXO GUANDU-ES",
+    "processes": [
+      {
+        "type": "IEMA",
+        "number": "0086/2025"
+      },
+      {
+        "type": "ANM",
+        "number": "896.002/2010"
+      }
+    ],
+    "license": "L.O. 0347/2025 — vencimento 06/08/2031",
+    "utm": "",
+    "substance": "",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "responsible",
+      "label": "Encarregado",
+      "type": "text"
+    },
+    {
+      "id": "inside_iema",
+      "label": "O empreendimento está dentro da área de intervenção determinada pelo IEMA?",
+      "type": "single_choice",
+      "options": [
+        "Sim",
+        "Não"
+      ]
+    },
+    {
+      "id": "inside_anm",
+      "label": "A frente de lavra está dentro da Reserva Medida do ANM?",
+      "type": "single_choice",
+      "options": [
+        "Sim",
+        "Não"
+      ]
+    },
+    {
+      "id": "occurrence",
+      "label": "Ocorrência",
+      "type": "single_choice",
+      "options": [
+        "Matacão",
+        "Rocha",
+        "Capeado"
+      ]
+    },
+    {
+      "id": "occurrence_other",
+      "label": "Ocorrência — outro",
+      "type": "text"
+    },
+    {
+      "id": "substance_visit",
+      "label": "Substância",
+      "type": "single_choice",
+      "options": [
+        "Mármore",
+        "Calcita",
+        "Brita",
+        "Granito"
+      ]
+    },
+    {
+      "id": "substance_other",
+      "label": "Substância — outra",
+      "type": "text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cond_01",
+      "number": "01",
+      "title": "CONDICIONANTE Nº 01",
+      "items": [
+        {
+          "id": "cond_01_texto",
+          "text": "INFORMATIVA: ESTA LICENÇA FOI CONCEDIDA EM FACE DA PORTARIA DE LAVRA Nº 75/2021 VINCULADA AO PROCESSO ANM 896.002/2010, E REFERE-SE ÀS ATIVIDADES DE EXTRAÇÃO DE ROCHAS PARA FINS ORNAMENTAIS NA LOCALIDADE DE VILA NOVA DE BANANAL, ZONA RURAL, LAGOA PRETA, BAIXO GUANDU/ES, EM ÁREA ÚTIL DE 29,48 HA. CÓPIA DESTA LICENÇA DEVERÁ SER ENCAMINHADA À ANM.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_01_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_01_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_01_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_02",
+      "number": "02",
+      "title": "CONDICIONANTE Nº 02",
+      "items": [
+        {
+          "id": "cond_02_texto",
+          "text": "INFORMATIVA: A ÁREA ÚTIL LICENCIADA ESTÁ DELIMITADA POR UM POLÍGONO DE 25 (VINTE E CINCO) VÉRTICES, CUJOS PONTOS TÊM AS SEGUINTES COORDENADAS UTM 24K em SIRGAS 2000:(01) 272529/7814801, (02) 272479/7814840, (03) 272435/7815252, (04) 272602/7815462, (05) 272640/7815503, (06) 272649/7815497, (07) 272616/7815462, (08) 272445/7815248, (09) 272492/7814846, (10) 272524/7814820, (11) 272537/7814811, (12) 272555/7814834, (13) 272619/7814858, (14) 272660/7814851, (15) 272749/7814840, (16) 272769/7814830, (17) 272795/7814819, (18) 272780/7814755, (19) 272715/7814719, (20) 272754/7814670, (21) 272727/7814658, (22) 272817/7814595, (23) 273057/7814410, (24) 272814/7814272, (25) 272751/7814235, (26) 272620/7814234, (27) 272517/7814287, (28) 272484/7814339, (29) 272444/7814377, (30) 272381/7814404, (31) 272353/7814394, (32) 272251/7814420, (33) 272194/7814424, (34) 272109/7814419, (35) 272061/7814458, (36) 272020/7814492, (37) 272169/7814545, (38) 272399/7814630, (39) 272552/7814682, (40) 272592/7814696, (41) 272518/7814784.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_02_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_02_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_02_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_03",
+      "number": "03",
+      "title": "CONDICIONANTE Nº 03",
+      "items": [
+        {
+          "id": "cond_03_texto",
+          "text": "INFORMATIVA: O EMPREENDIMENTO DEVERÁ SE MANTER RESTRITO AOS LIMITES DA ÁREA LICENCIADA DESCRITA NA CONDICIONANTE \"2\", INCLUINDO PRAÇAS DE TRABALHO, DEPÓSITO DE ESTÉREIS, INSTALAÇÕES DE APOIO E, PRINCIPALMENTE, AS FRENTES DE EXTRAÇÃO. CASO VENHA A SER NECESSÁRIO AMPLIAR A ÁREA LICENCIADA, DEVERÁ SER REQUERIDA E OBTIDA A DEVIDA LICENÇA PREVIAMENTE A QUALQUER INTERVENÇÃO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_03_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_03_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_03_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_04",
+      "number": "04",
+      "title": "CONDICIONANTE Nº 04",
+      "items": [
+        {
+          "id": "cond_04_texto",
+          "text": "INFORMATIVA: ESTA LICENÇA SUBSTITUI A LO GSIM/CM/N° 107/2022/CLASSE IV, POR MOTIVO DE AMPLIAÇÃO DE LICENÇA COM UNIFICAÇÃO DAS ÁREAS.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_04_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_04_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_04_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_05",
+      "number": "05",
+      "title": "CONDICIONANTE Nº 05",
+      "items": [
+        {
+          "id": "cond_05_texto",
+          "text": "INFORMATIVA: A ATIVIDADE DE LAVRA DEVERÁ OCORRER APENAS NA ÁREA ÚTIL LICENCIADA E INSERIDA NA POLIGONAL ANM DA TITULAR, COM PLANEJAMENTO DO AVANÇO DE LAVRA E FORMAÇÃO DE BANCADAS, VISANDO UMA EXPLOTAÇÃO RACIONAL, UMA ADEQUADA CONFORMAÇÃO TOPOGRÁFICA E A GERAÇÃO DE CONDIÇÕES POTENCIAIS PARA REVEGETAÇÃO DA ÁREA CONCOMITANTE AO AVANÇO DA FRENTE DE LAVRA.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_05_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_05_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_05_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_06",
+      "number": "06",
+      "title": "CONDICIONANTE Nº 06",
+      "items": [
+        {
+          "id": "cond_06_texto",
+          "text": "MANTER A CÓPIA DA PLANTA DE DETALHE ATUALIZADA JUNTO DA LICENÇA DE OPERAÇÃO PARA EFEITOS DE FISCALIZAÇÃO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_06_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_06_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_06_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_07",
+      "number": "07",
+      "title": "CONDICIONANTE Nº 07",
+      "items": [
+        {
+          "id": "cond_07_texto",
+          "text": "MANTER VIGENTE A DECLARAÇÃO DE USO DAS ÁGUAS SUBTERRÂNEAS EMITIDA PELA AGERH, DEIXANDO-A COM ESTA LICENÇA PARA FINS DE FISCALIZAÇÃO. ATENTAR PARA AS ORIENTAÇÕES DA AGERH QUANTO À REGULAMENTAÇÃO DA OUTORGA DE DIREITO DE USO DOS RECURSOS HÍDRICOS SUBTERRÂNEOS, BEM COMO PARA AS RECOMENDAÇÕES ESTABELECIDAS NAS RESOLUÇÕES EDITADAS PELA AGERH DURANTE O PERÍODO DE CRISE HÍDRICA, QUE IMPLICAM NOS CENÁRIOS DE ALERTA OU DE ATENÇÃO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_07_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_07_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_07_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_08",
+      "number": "08",
+      "title": "CONDICIONANTE Nº 08",
+      "items": [
+        {
+          "id": "cond_08_texto",
+          "text": "MANTER O SISTEMA DE DRENAGEM EFICIENTE E INTEGRADO (CAIXAS SECAS, VALETAS, BACIAS, DRENOS E DECANTADORES) NAS VIAS DE ACESSO, PRAÇAS DE TRABALHO, DEPÓSITOS DE ESTÉREIS E DEPÓSITOS DE CAMADA ORGÂNICA. DEVERÁ SER PREVISTO SISTEMA DE TRATAMENTO ESPECÍFICO PARA A POLPA QUE SERÁ GERADA QUANDO DO CORTE COM FIO DIAMANTADO. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_08_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_08_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_08_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_09",
+      "number": "09",
+      "title": "CONDICIONANTE Nº 09",
+      "items": [
+        {
+          "id": "cond_09_texto",
+          "text": "REALIZAR PERIODICAMENTE INSPEÇÃO DO SISTEMA DE TRATAMENTO DE EFLUENTES SANITÁRIOS (BIODIGESTOR). O LODO DA LIMPEZA DO BIODIGESTOR PODE SER MISTURADO COM CALCÁRIO EM UMA PROPORÇÃO MÍNIMA DE 50% PARA DESINFECÇÃO E POSTERIOR UTILIZAÇÃO NA AGRICULTURA, EM ÁREAS DE CULTIVOS QUE ALIMENTOS QUE NÃO SÃO CONSUMIDOS CRUS OU ONDE A PARTE COMESTÍVEL NÃO ENTRE EM CONTATO DIRETO COM O SOLO. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_09_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_09_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_09_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_10",
+      "number": "10",
+      "title": "CONDICIONANTE Nº 10",
+      "items": [
+        {
+          "id": "cond_10_texto",
+          "text": "A MANUTENÇÃO E ABASTECIMENTO DE MÁQUINAS E EQUIPAMENTOS DEVERÃO SER REALIZADAS SOBRE BASES IMPERMEABILIZADAS, COM DISPOSITIVOS DE PROTEÇÃO PARA NÃO OCORRER CONTAMINAÇÃO DO SOLO POR ÓLEOS E GRAXAS E COM DIRECIONAMENTO PARA O SSAO. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_10_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_10_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_10_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_11",
+      "number": "11",
+      "title": "CONDICIONANTE Nº 11",
+      "items": [
+        {
+          "id": "cond_11_texto",
+          "text": "ACONDICIONAR E DESTINAR ADEQUADAMENTE RESÍDUOS ORGÂNICOS, PAPEL, PLÁSTICOS, SUCATAS, PNEUS E OUTROS RESÍDUOS GERADOS PELA ATIVIDADE, DANDO ESPECIAL ATENÇÃO AO MATERIAL PASSÍVEL DE RECICLAGEM, ZELANDO ASSIM, PELA HIGIENE, SEGURANÇA, PROTEÇÃO AMBIENTAL E ASPECTO VISUAL DA REGIÃO. EVITAR SUCATAS E OUTROS RESÍDUOS ESPALHADOS NA ÁREA DO EMPREENDIMENTO. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_11_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_11_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_11_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_12",
+      "number": "12",
+      "title": "CONDICIONANTE Nº 12",
+      "items": [
+        {
+          "id": "cond_12_texto",
+          "text": "ELABORAR ANUALMENTE O INVENTÁRIO DE RESÍDUOS INDUSTRIAIS DO SINIR, CONFORME ESTABELECE A RESOLUÇÃO CONAMA N.° 313/2002 E PORTARIA MMA N.º 280/2020, ATRAVÉS DO SÍTIO ELETRÔNICO HTTPS://INVENTARIO.SINIR.GOV.BR/#/, SEGUINDO AS ORIENTAÇÕES INDICADAS NO REFERIDO SITE. CONSIDERA-SE RESÍDUO SÓLIDO TAMBÉM OS RESÍDUOS NOS ESTADOS SEMISSÓLIDO, GASOSO - QUANDO CONTIDO, E LÍQUIDO (EFLUENTES INDUSTRIAIS E/OU DOMÉSTICOS SATURADOS) GERADOS NO EMPREENDIMENTO E ENVIADOS À EMPRESA DESTINADORA, DEVENDO TAIS RESÍDUOS SEREM CONTEMPLADOS NO INVENTÁRIO. APRESENTAR ANUALMENTE AO IEMA O RELATÓRIO DO INVENTÁRIO TRANSMITIDO AO MMA, COM O COMPROVANTE DE ENVIO DO INVENTÁRIO AO SINIR. PRAZO: ATÉ 30 DE ABRIL DO ANO SUBSEQUENTE.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_12_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_12_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_12_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_13",
+      "number": "13",
+      "title": "CONDICIONANTE Nº 13",
+      "items": [
+        {
+          "id": "cond_13_texto",
+          "text": "TODA E QUALQUER MOVIMENTAÇÃO DE RESÍDUOS (COLETA, TRANSPORTE, ARMAZENAMENTO TEMPORÁRIO E DESTINAÇÃO FINAL DOS RESÍDUOS) DEVERÁ SER EXECUTADA UTILIZANDO-SE, EXCLUSIVAMENTE, O SISTEMA DE MOVIMENTAÇÃO DE RESÍDUOS DO IEMA - SISTEMA MTR-ES, PARA A EMISSÃO DOS CORRESPONDENTES DOCUMENTOS (MANIFESTO DE TRANSPORTE DE RESÍDUOS - MTR, CERTIFICADO DE DESTINAÇÃO FINAL - CDF), CONFORME TODAS AS DIRETRIZES E PRAZOS DO DECRETO ESTADUAL N.º 5.177/2022 E INSTRUÇÕES NORMATIVAS DO IEMA N.º 003/2023 E N.º 006/2024, E ALTERAÇÕES. O ACESSO A PLATAFORMA DIGITAL DO SISTEMA MTR-ES ESTÁ DISPONÍVEL NO SÍTIO ELETRÔNICO DO IEMA. A DECLARAÇÃO DE MOVIMENTAÇÃO DE RESÍDUOS (DMR) DEVERÁ SER ENVIADA TRIMESTRALMENTE ATRAVÉS DO SISTEMA MTR-ES. O CERTIFICADO DE DESTINAÇÃO FINAL DE RESÍDUOS - CDF EMITIDO PELO SISTEMA MTR ES, É O ÚNICO DOCUMENTO VÁLIDO QUE CERTIFICA A EFETIVA DESTINAÇÃO AMBIENTALMENTE CORRETA DE UM RESÍDUO NO ESTADO DO ESPÍRITO SANTO, INCLUSIVE DE DESTINAÇÃO FINAL PARA EMPRESAS LOCALIZADAS EM OUTROS ESTADOS DA FEDERAÇÃO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_13_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_13_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_13_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_14",
+      "number": "14",
+      "title": "CONDICIONANTE Nº 14",
+      "items": [
+        {
+          "id": "cond_14_texto",
+          "text": "O PISO DA PRAÇA DE MANOBRAS, PÁTIOS DE ESTOCAGEM DE BLOCOS E OS ACESSOS INTERNOS DEVERÃO TER INCLINAÇÃO SUAVE PARA O INTERIOR DA MESMA, DIRECIONANDO AS ÁGUAS PLUVIAIS PARA O SISTEMA DE DRENAGEM IMPLANTADO. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_14_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_14_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_14_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_15",
+      "number": "15",
+      "title": "CONDICIONANTE Nº 15",
+      "items": [
+        {
+          "id": "cond_15_texto",
+          "text": "ORIENTATIVA: O SOLO UTILIZADO COMO APOIO OPERACIONAL NA DERRUBADA DE PRANCHA, E OUTROS FINS, DEVERÁ SER OBTIDO, PREFERENCIALMENTE, ATRAVÉS DE ESCAVAÇÕES NO TERRENO VISANDO GERAÇÃO DE MAIS ESPAÇO PARA DEPOSIÇÃO DOS REJEITOS/ESTÉREIS, DO DECAPEAMENTO E DOS SEDIMENTOS ORIUNDOS DAS LIMPEZAS DAS CAIXAS SECAS E BACIAS DE SEDIMENTAÇÃO. EVITAR AS ESCAVAÇÕES EM BARRANCOS.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_15_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_15_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_15_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_16",
+      "number": "16",
+      "title": "CONDICIONANTE Nº 16",
+      "items": [
+        {
+          "id": "cond_16_texto",
+          "text": "ORIENTATIVA: ZELAR PELA ORGANIZAÇÃO DO EMPREENDIMENTO, MANTENDO AS PRAÇAS E ACESSOS FAVORÁVEIS A MOBILIDADE, EVITAR REJEITOS/ESTÉREIS ESPALHADOS, OU DISPOSIÇÕES IMPROVISADAS.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_16_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_16_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_16_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_17",
+      "number": "17",
+      "title": "CONDICIONANTE Nº 17",
+      "items": [
+        {
+          "id": "cond_17_texto",
+          "text": "OS ESTÉREIS GERADOS DEVEM SER FRAGMENTADOS PARA QUE O VOLUME INDIVIDUAL DO FRAGMENTO SEJA MENOR QUE UM METRO CÚBICO VISANDO OTIMIZAR A ÁREA DE DEPÓSITO DE ESTÉREIS/REJEITOS, AUMENTAR A ESTABILIDADE DO DEPÓSITO, FACILITAR A REVEGETAÇÃO DO DEPÓSITO QUANDO DO FIM DAS ATIVIDADES DE LAVRA, DAR HARMONIA TOPOGRÁFICA, DRENABILIDADE E OCUPANDO ÁREAS QUE ESTEJAM PREVIAMENTE DELIMITADAS PREFERENCIALMENTE COM UMA LEIRA DE BLOCOS. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_17_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_17_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_17_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_18",
+      "number": "18",
+      "title": "CONDICIONANTE Nº 18",
+      "items": [
+        {
+          "id": "cond_18_texto",
+          "text": "Segregar e estocar os fragmentos regulares de rocha com potencial de aproveitamento futuro decorrente dos avanços e disponibilidades tecnológicas, E UTILIZÁ-LOS TAMBÉM NA DELIMITAÇÃO E ESTRUTURAÇÃO DO DEPÓSITO DE REJEITOS/ESTÉREIS, DELIMITAÇÃO E PROTEÇÃO DOS FRAGMENTOS FLORESTAIS E DE ÁREAS INSTÁVEIS EM GERAL. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_18_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_18_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_18_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_19",
+      "number": "19",
+      "title": "CONDICIONANTE Nº 19",
+      "items": [
+        {
+          "id": "cond_19_texto",
+          "text": "IMPLANTAR DIQUE DE CONTENÇÃO NA BASE DOS DEPÓSITOS DE ESTÉREIS COM BLOCOS REFUGADOS E IMPLANTAR BACIA DE SEDIMENTAÇÃO CONFORME PROPOSTO NO RCA. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_19_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_19_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_19_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_20",
+      "number": "20",
+      "title": "CONDICIONANTE Nº 20",
+      "items": [
+        {
+          "id": "cond_20_texto",
+          "text": "APRESENTAR RELATÓRIO FOTOGRÁFICO QUE COMPROVE A COLOCAÇÃO, NA ENTRADA DO EMPREENDIMENTO (À MARGEM DA ESTRADA) DE UMA PLACA INFORMATIVA, DE FÁCIL VISUALIZAÇÃO E LEITURA, PRAZO PARA ATENDIMENTO DE 30 DIA(S). COM FUNDO BRANCO E TEXTO NA COR PRETA, NAS DIMENSÕES MÍNIMAS DE 1,20M X 0,80M, COM AS SEGUINTES INFORMAÇÕES:\nRAZÃO SOCIAL: PEMAGRAN MINERAÇÃO S.A.\nPROCESSO IEMA Nº 086/2025 LICENÇA DE OPERAÇÃO Nº 0347/2025\nATIVIDADE: EXTRAÇÃO DE GRANITO\nPROCESSO ANM Nº 896.002/2010 PORTARIA DE LAVRA Nº 75/2021\nCOORDENADAS UTM DA FRENTE DE LAVRA (SIRGAS 2000): 272570/7814470\nTELEFONE DO IEMA: (27) 3636-2599 - FISCALIZAÇÃO",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_20_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_20_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_20_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_21",
+      "number": "21",
+      "title": "CONDICIONANTE Nº 21",
+      "items": [
+        {
+          "id": "cond_21_texto",
+          "text": "PROMOVER A IMEDIATA REGULARIZAÇÃO TOPOGRÁFICA E REVEGETAÇÃO DE TALUDES DE CORTE FORMADOS EM VIRTUDE DA ABERTURA DE ACESSOS, ALÉM DE DEMAIS TALUDES QUE POSSUAM SOLO EXPOSTO PROPÍCIO À EROSÃO, MESMO QUE TEMPORARIAMENTE. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_21_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_21_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_21_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_22",
+      "number": "22",
+      "title": "CONDICIONANTE Nº 22",
+      "items": [
+        {
+          "id": "cond_22_texto",
+          "text": "APRESENTAR PROJETO DE MEDIDA COMPENSATÓRIA, PELOS DANOS NÃO MITIGÁVEIS CAUSADOS PELAS ATIVIDADES DE LAVRA, VOLTADO À RECOMPOSIÇÃO FLORESTAL E CONTEMPLANDO UMA ÁREA TOTAL DE 19,48 HECTARES QUE EQUIVALENTE À ÁREA LICENCIADA, CONTENDO ANUÊNCIA DO PROPRIETÁRIO DA ÁREA, PLANTA DE DETALHE E MEMORIAL DESCRITIVO, COM DELIMITAÇÃO DO POLÍGONO, GEORREFERENCIADO EM UTM DATUM SIRGAS 2000. O PROJETO DEVE PRIORIZAR A RECUPERAÇÃO DE ÁREAS NA PROPRIEDADE IMPACTADA PELA MINERAÇÃO E/OU ÁREAS VIZINHAS, VISANDO, PRINCIPALMENTE, A MELHORIA DA DISPONIBILIDADE HÍDRICA DA REGIÃO, PORTANTO, DEVE PRIORIZAR ÁREAS DE ZONA DE RECARGA HÍDRICA E, AINDA, ÁREAS EM ESTÁGIO AVANÇADO DE DEGRADAÇÃO DO SOLO OU QUE FAÇAM LIGAÇÃO DE FRAGMENTOS FLORESTAIS NATIVOS, CRIANDO CORREDORES ECOLÓGICOS. O PROJETO DEVE AINDA PRIORIZAR A INTRODUÇÃO DE ESPÉCIES EM RISCO DE EXTINÇÃO E DO MAIOR NÚMERO DE ESPÉCIES FLORESTAIS NATIVAS FRUTÍFERAS DE ACORDO COM LEVANTAMENTO FLORÍSTICO DA REGIÃO, VISANDO O ENRIQUECIMENTO FLORESTAL, E ALIMENTAÇÃO E ATRAÇÃO DA FAUNA SILVESTRE E, SEGUIR ORIENTAÇÕES DO CAPÍTULO DE \"MEDIDA COMPENSATÓRIA\" DO TERMO DE REFERÊNCIA DE RCA/PRAD DISPONÍVEL NO SÍTIO ELETRÔNICO DO IEMA. CASO NÃO HAJA VIABILIDADE, A EMPRESA DEVE APRESENTAR PROPOSTA DE CONVERSÃO DE MEDIDA COMPENSATÓRIA EM PROJETOS DE CONSERVAÇÃO DE ÁGUA E DO SOLO PARA RECUPERAÇÃO DE ÁREAS DEGRADADAS, OU APOIO NA INFRAESTRUTURA OU REGULARIZAÇÃO FUNDIÁRIA DAS ÁREAS DE UNIDADES DE CONSERVAÇÃO ESTADUAIS. PRAZO PARA ATENDIMENTO DE 90 DIA(S).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_22_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_22_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_22_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_23",
+      "number": "23",
+      "title": "CONDICIONANTE Nº 23",
+      "items": [
+        {
+          "id": "cond_23_texto",
+          "text": "APRESENTAR, ANUALMENTE, RELATÓRIO DESCRITIVO E FOTOGRÁFICO, ELABORADO POR PROFISSIONAL DEVIDAMENTE HABILITADO CONTENDO ART DE EXECUÇÃO DO PROJETO DE MEDIDA COMPENSATÓRIA, VISANDO A RESTAURAÇÃO FLORESTAL NATIVA DE 29,48 HA. RESSALTAMOS QUE DEVERÃO SER EXECUTADOS OS DEVIDOS TRATOS CULTURAIS POR, NO MÍNIMO, 04 (QUATRO) ANOS, A FIM DE GARANTIR O SUCESSO DO REFLORESTAMENTO E QUE DEVEM SER APLICADAS TODAS AS ORIENTAÇÕES TÉCNICAS E TODOS OS TRATOS CULTURAIS NECESSÁRIOS NO PLANTIO E NA MANUTENÇÃO DO REFLORESTAMENTO, TAIS COMO, IRRIGAÇÃO, REPLANTIO, CONTROLE DE PLANTAS DANINHAS, CONTROLE DE LIANAS, CONTROLE DE FORMIGA, IMPLANTAÇÃO DE ACEIROS, ISOLAMENTO E IDENTIFICAÇÃO DA ÁREA. O RELATÓRIO DEVE CONTER ORTOFOTO DA ÁREA POR AEROLEVANTAMENTO COM VANT (VEÍCULO AÉREO NÃO TRIPULADO), CONFORME INSTRUÇÃO NORMATIVA N° 08-N/2020. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO JUNTAMENTE COM O RELATÓRIO ANUAL DE ATIVIDADES APÓS APROVAÇÃO DO PROJETO PELO IEMA. PRAZO PARA ATENDIMENTO A CADA 365 DIA(S).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_23_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_23_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_23_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_24",
+      "number": "24",
+      "title": "CONDICIONANTE Nº 24",
+      "items": [
+        {
+          "id": "cond_24_texto",
+          "text": "ORIENTATIVA: TODO FRAGMENTO FLORESTAL EXISTENTE NO ENTORNO DA ÁREA ÚTIL DEVERÁ SER PRESERVADO. QUALQUER SUPRESSÃO SOMENTE PODERÁ OCORRER COM AUTORIZAÇÃO PRÉVIA DO IEMA QUANTO À FAUNA E DO IDAF QUANTO À FLORA, DEVENDO CÓPIA DA AUTORIZAÇÃO DO IDAF SER ENCAMINHADA AO IEMA NO PRAZO DE ATÉ 30 (TRINTA) DIAS APÓS EXPEDIÇÃO E ANTES DE QUALQUER INTERVENÇÃO;",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_24_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_24_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_24_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_25",
+      "number": "25",
+      "title": "CONDICIONANTE Nº 25",
+      "items": [
+        {
+          "id": "cond_25_texto",
+          "text": "NAS ÁREAS JÁ LAVRADAS DEVE SER REALIZADO O ENCHIMENTO MÍNIMO NAS BERMAS DOS TALUDES E NAS CAVAS GERADAS, E POSTERIORMENTE, PLANTIO DE GRAMÍNEAS, LEGUMINOSAS E ESPÉCIES ARBÓREAS NATIVAS DE RÁPIDO CRESCIMENTO NAS BORDAS DOS TALUDES VISANDO MINIMIZAR O IMPACTO VISUAL. O ANGICO BRANCO, JACARANDÁ, AROEIRA PIMENTEIRA E ARAÇÁ SÃO EXEMPLOS DE ESPÉCIES FLORESTAIS NATIVAS DE RÁPIDO CRESCIMENTO MESMO EM REGIÕES SECAS E DE SOLOS RASOS E DE BAIXA FERTILIDADE. ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO COM O RELATÓRIO ANUAL DE ATIVIDADES.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_25_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_25_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_25_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_26",
+      "number": "26",
+      "title": "CONDICIONANTE Nº 26",
+      "items": [
+        {
+          "id": "cond_26_texto",
+          "text": "APRESENTAR O PROJETO DE EDUCAÇÃO AMBIENTAL PARA TRABALHADORES (PEAT) CONFORME INSTRUÇÃO NORMATIVA IEMA Nº 13-N/2024. O PROJETO DEVE INCLUIR O TEMA FAUNA COM ÊNFASE NOS CRIMES CONTRA A FAUNA, PARA QUE TODOS TENHAM CONHECIMENTO E CONTRIBUAM PARA QUALIDADE AMBIENTAL E SUSTENTÁVEL DO EMPREENDIMENTO. A ABORDAGEM SOBRE A FAUNA DEVERÁ SER ACOMPANHADA POR UM BIÓLOGO. COMPROVAR POR MEIO DE RELATÓRIO FOTOGRÁFICO E CONTEÚDO DA CAPACITAÇÃO, E RELATAR AS CONTRIBUIÇÕES E O PROCESSO EVOLUTIVO DAS PARTICIPAÇÕES, NO RELATÓRIO ANUAL;",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_26_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_26_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_26_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_27",
+      "number": "27",
+      "title": "CONDICIONANTE Nº 27",
+      "items": [
+        {
+          "id": "cond_27_texto",
+          "text": "REALIZAR ANUALMENTE DUAS CAMPANHAS DE MONITORAMENTO DA FAUNA SILVESTRE NA ÁREA DE INFLUÊNCIA DIRETA DO EMPREENDIMENTO, ADAPTADAS À SAZONALIDADE, COM ÊNFASE PARA AS ESPÉCIES AMEAÇADAS DE EXTINÇÃO CITADAS NO ESTUDO DE FAUNA, A FIM DE AVALIAR OS IMPACTOS DA ATIVIDADE SOBRE A FAUNA E PROPOR MEDIDAS MITIGADORAS. AS CAMPANHAS DE MONITORAMENTO DEVERÃO SEGUIR A MESMA METODOLOGIA DE AMOSTRAGEM UTILIZADA ANTES DA OPERAÇÃO DO EMPREENDIMENTO. A ANÁLISE DOS RESULTADOS DEVE SER COMPARATIVA, CONSIDERANDO AS CAMPANHAS ANTERIORES. EM CASO DE USO DE MÉTODOS INVASIVOS DEVERÁ SER OBTIDA PREVIAMENTE A AUTORIZAÇÃO DE MANEJO DE FAUNA SILVESTRE. DEVERÁ SER APRESENTADO PLANO DE MONITORAMENTO EM 60 (SESSENTA) DIAS E ENCAMINHAR COMPROVAÇÃO DE CUMPRIMENTO JUNTAMENTE COM O RELATÓRIO ANUAL DE ATIVIDADES APÓS APROVAÇÃO DO PROJETO PELO IEMA. PRAZO PARA ATENDIMENTO DE 365 DIA(S).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_27_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_27_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_27_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_28",
+      "number": "28",
+      "title": "CONDICIONANTE Nº 28",
+      "items": [
+        {
+          "id": "cond_28_texto",
+          "text": "APRESENTAR ART DE EXECUÇÃO DA LAVRA, DEVENDO TAL ATIVIDADE SER CONFIADA A PROFISSIONAL DEVIDAMENTE HABILITADO. PRAZO PARA ATENDIMENTO DE 30 DIA(S).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_28_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_28_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_28_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_29",
+      "number": "29",
+      "title": "CONDICIONANTE Nº 29",
+      "items": [
+        {
+          "id": "cond_29_texto",
+          "text": "IMPLANTAR UMA BARREIRA FÍSICA, COMO UMA TELA, ENTRE A ÁREA ÚTIL DO EMPREENDIMENTO E O FRAGMENTO FLORESTAL LIMÍTROFE. AS INTERVENÇÕES REALIZADAS NA ÁREA NÃO PODERÃO AFETAR OS FRAGMENTOS FLORESTAIS ADJACENTES. COMPROVAR A IMPLANTAÇÃO POR MEIO DE RELATÓRIO FOTOGRÁFICO. PRAZO PARA ATENDIMENTO DE 60 DIA(S).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_29_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_29_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_29_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_30",
+      "number": "30",
+      "title": "CONDICIONANTE Nº 30",
+      "items": [
+        {
+          "id": "cond_30_texto",
+          "text": "ORIENTATIVA: EVITAR A PRESENÇA DE ANIMAIS DOMÉSTICOS, ESPECIALMENTE CÃES E GATOS, NAS ÁREAS DE APOIO DO EMPREENDIMENTO E EM SEU ENTORNO, DE FORMA A PREVENIR INTERAÇÕES COM A FAUNA SILVESTRE LOCAL. RECOMENDA-SE QUE O EMPREENDEDOR IMPLEMENTE MEDIDAS DE CONTROLE, COMO IMPEDIMENTO DE ACESSO DESSES ANIMAIS ÀS ÁREAS OPERACIONAIS, AÇÕES DE CONSCIENTIZAÇÃO JUNTO AOS TRABALHADORES E MONITORAMENTO PERIÓDICO PARA IDENTIFICAR E MITIGAR POSSÍVEIS OCORRÊNCIAS.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_30_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_30_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_30_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_31",
+      "number": "31",
+      "title": "CONDICIONANTE Nº 31",
+      "items": [
+        {
+          "id": "cond_31_texto",
+          "text": "INFORMATIVA: O TRANSPORTE POR VIAS PÚBLICAS DO MINÉRIO PRODUZIDO DEVERÁ ATENDER ÀS NORMAS DE TRANSPORTE DE CARGAS, INDEPENDENTEMENTE DESTE TRANSPORTE SER OU NÃO TERCEIRIZADO. TAIS NORMAS SÃO ESTABELECIDAS PELOS ÓRGÃOS COMPETENTES, TAIS COMO DNIT E DER. PARA O TRANSPORTE, TAMBÉM DEVERÃO SER ADOTADAS MEDIDAS QUE EVITEM A EMISSÃO DE MATERIAL PARTICULADO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_31_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_31_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_31_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_32",
+      "number": "32",
+      "title": "CONDICIONANTE Nº 32",
+      "items": [
+        {
+          "id": "cond_32_texto",
+          "text": "APRESENTAR, ANUALMENTE, EM PASTA PRÓPRIA, RELATÓRIO FOTOGRÁFICO E DESCRITIVO, MOSTRANDO A EVOLUÇÃO COMPARATIVA DAS ATIVIDADES DE LAVRA, COMO TAMBÉM DAS MEDIDAS COMPENSATÓRIAS, DE RECUPERAÇÃO E MINIMIZAÇÃO EXECUTADAS, INCLUINDO O CUMPRIMENTO DE TODAS AS CONDICIONANTES ESTABELECIDAS NESTA LICENÇA. DEVE CONTER ORTOFOTO DA ÁREA POR AEROLEVANTAMENTO COM VANT (VEÍCULO AÉREO NÃO TRIPULADO) DA ÁREA DO EMPREENDIMENTO COM A DELIMITAÇÃO DA ÁREA TOTAL LICENCIADA, CONFORME INSTRUÇÃO NORMATIVA N° 08-N/2020. TODAS AS FOTOS DEVERÃO SER EM CORES, NÍTIDAS, POSSUIR LEGENDA E O ALVO DEVE SER CAPTURADO A UMA DISTÂNCIA CAPAZ DE SER IDENTIFICADO NO CONTEXTO DA ÁREA. PRAZO PARA ATENDIMENTO A CADA 365 DIA(S).",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_32_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_32_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_32_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_33",
+      "number": "33",
+      "title": "CONDICIONANTE Nº 33",
+      "items": [
+        {
+          "id": "cond_33_texto",
+          "text": "ORIENTATIVA: COMUNICAR AO IEMA, EM CASO DE ALTERAÇÕES CADASTRAIS OU A MUDANÇA DE TITULARIDADE DO EMPREENDIMENTO NO PRAZO MÁXIMO DE 15 (QUINZE) DIAS APÓS A ALTERAÇÃO OU A MUDANÇA.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_33_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_33_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_33_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_34",
+      "number": "34",
+      "title": "CONDICIONANTE Nº 34",
+      "items": [
+        {
+          "id": "cond_34_texto",
+          "text": "INFORMATIVA: MANTER ATUALIZADOS O ENDEREÇO POSTAL, O CORREIO ELETRÔNICO E O TELEFONE DE CONTATO DA EMPRESA DURANTE A VIGÊNCIA DA LICENÇA.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_34_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_34_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_34_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_35",
+      "number": "35",
+      "title": "CONDICIONANTE Nº 35",
+      "items": [
+        {
+          "id": "cond_35_texto",
+          "text": "INFORMATIVA: AS PLANTAS, PROJETOS E ESTUDOS DEVERÃO SER ELABORADOS POR PROFISSIONAIS LEGALMENTE HABILITADOS, DEVENDO CONSTAR O NÚMERO DE SEU REGISTRO NO CONSELHO REGIONAL DA CLASSE E AINDA AS RESPECTIVAS CÓPIAS DE ANOTAÇÃO DE RESPONSABILIDADE TÉCNICA (ART) DOS PROFISSIONAIS HABILITADOS PARA ELABORAÇÃO DE CADA PROJETO/PLANO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_35_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_35_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_35_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_36",
+      "number": "36",
+      "title": "CONDICIONANTE Nº 36",
+      "items": [
+        {
+          "id": "cond_36_texto",
+          "text": "INFORMATIVA: EM CASO DE OCORRÊNCIA DE ACIDENTES AMBIENTAIS DECORRENTES DA ATIVIDADE DE LAVRA, SEJA NA ÁREA ÚTIL LICENCIADA OU QUE ULTRAPASSEM OS SEUS LIMITES, A EMPRESA DEVERÁ COMUNICAR IMEDIATAMENTE AO IEMA O FATO OCORRIDO ATRAVÉS DOS TELEFONES DE PLANTÃO (27) 99979-1709 OU (27) 99621-7592.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_36_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_36_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_36_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_37",
+      "number": "37",
+      "title": "CONDICIONANTE Nº 37",
+      "items": [
+        {
+          "id": "cond_37_texto",
+          "text": "INFORMATIVA: O CUMPRIMENTO DAS CONDICIONANTES ACIMA NÃO INIBE OU RESTRINGE, DE FORMA ALGUMA, COMPLEMENTAÇÕES DAS INFORMAÇÕES ENCAMINHADAS, CASO A EQUIPE TÉCNICA JULGUE NECESSÁRIO, OU MESMO QUALQUER OUTRA MEDIDA QUE SE JULGAR CABÍVEL, DURANTE A ANÁLISE DO PROCESSO DE LICENCIAMENTO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_37_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_37_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_37_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_38",
+      "number": "38",
+      "title": "CONDICIONANTE Nº 38",
+      "items": [
+        {
+          "id": "cond_38_texto",
+          "text": "INFORMATIVA: ESTA LICENÇA SE REFERE APENAS AOS ASPECTOS AMBIENTAIS DA ATIVIDADE EM QUESTÃO E, CONFORME DISPOSTO NO ART. 18, DO DECRETO ESTADUAL N° 4039-R DE 07 DE DEZEMBRO DE 2016, NÃO EXIME O SEU TITULAR DA APRESENTAÇÃO, AOS ÓRGÃOS COMPETENTES, DE OUTROS DOCUMENTOS LEGALMENTE EXIGÍVEIS. TAMBÉM NÃO INIBE OU RESTRINGE DE QUALQUER FORMA A AÇÃO DOS DEMAIS ÓRGÃOS E INSTITUIÇÕES FISCALIZADORAS NEM DESOBRIGA A EMPRESA DA OBTENÇÃO DE AUTORIZAÇÕES, ANUÊNCIAS, LAUDOS, CERTIDÕES, CERTIFICADOS OU OUTROS DOCUMENTOS PREVISTOS NA LEGISLAÇÃO VIGENTE, SENDO DE SUA RESPONSABILIDADE A ADOÇÃO DE QUALQUER PROVIDÊNCIA NESSE SENTIDO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_38_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_38_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_38_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_39",
+      "number": "39",
+      "title": "CONDICIONANTE Nº 39",
+      "items": [
+        {
+          "id": "cond_39_texto",
+          "text": "INFORMATIVA: APRESENTAÇÃO OBRIGATÓRIA DA LICENÇA EXPEDIDA PELO ÓRGÃO AMBIENTAL SEMPRE QUE A ATIVIDADE FOR VISTORIADA.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_39_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_39_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_39_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_40",
+      "number": "40",
+      "title": "CONDICIONANTE Nº 40",
+      "items": [
+        {
+          "id": "cond_40_texto",
+          "text": "INFORMATIVA: TODA DOCUMENTAÇÃO A SER APRESENTADA PARA ATENDIMENTO DAS EXIGÊNCIAS FEITAS PELO IEMA DEVERÁ MENCIONAR EXPLICITAMENTE O NÚMERO DA CONDICIONANTE, DO OFÍCIO, DA NOTIFICAÇÃO E/OU QUALQUER INSTRUMENTO A QUE SE REFERE.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_40_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_40_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_40_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_41",
+      "number": "41",
+      "title": "CONDICIONANTE Nº 41",
+      "items": [
+        {
+          "id": "cond_41_texto",
+          "text": "INFORMATIVA: O NÃO CUMPRIMENTO DAS CONDICIONANTES ACIMA PENALIZARÁ A EMPRESA COM A IMPOSIÇÃO DAS PENALIDADES DE MULTA E/OU INTERDIÇÃO/EMBARGO DAS ATIVIDADES/OBRA, CONFORME PREVISTO NOS INCISOS II, III E IV DO ARTIGO 8º DA LEI ESTADUAL 7058/2002, E AINDA DETERMINARÁ A SUSPENSÃO OU CASSAÇÃO DA LICENÇA, CONFORME PREVISTO NO ARTIGO 17 DA MESMA LEI.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_41_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_41_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_41_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_42",
+      "number": "42",
+      "title": "CONDICIONANTE Nº 42",
+      "items": [
+        {
+          "id": "cond_42_texto",
+          "text": "INFORMATIVA: A CONSTRUÇÃO, REFORMA, AMPLIAÇÃO, INSTALAÇÃO OU FUNCIONAMENTO DE ESTABELECIMENTOS, OBRAS OU SERVIÇOS POTENCIALMENTE POLUIDORES, CONTRARIANDO AS NORMAS LEGAIS E REGULAMENTARES PERTINENTES, CONSTITUI CRIME CONTRA O MEIO AMBIENTE, SUJEITO À PENA DE DETENÇÃO DE UM A SEIS MESES, NOS TERMOS DO ART. 60 DA LEI 9.605/98.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_42_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_42_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_42_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_43",
+      "number": "43",
+      "title": "CONDICIONANTE Nº 43",
+      "items": [
+        {
+          "id": "cond_43_texto",
+          "text": "INFORMATIVA: REQUERER RENOVAÇÃO DESTA LICENÇA ATÉ 120 (CENTO E VINTE) DIAS ANTES DO SEU VENCIMENTO.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_43_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_43_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_43_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "cond_44",
+      "number": "44",
+      "title": "CONDICIONANTE Nº 44",
+      "items": [
+        {
+          "id": "cond_44_texto",
+          "text": "ORIENTATIVA: A CONTAGEM DO PRAZO DESTA LICENÇA E DAS CONDICIONANTES ACIMA SE INICIA A PARTIR DA ASSINATURA DA MESMA.",
+          "type": "display_text"
+        },
+        {
+          "id": "cond_44_classificacao",
+          "label": "Classificação",
+          "type": "single_choice",
+          "options": [
+            "Informativa",
+            "Executiva"
+          ]
+        },
+        {
+          "id": "cond_44_situacao",
+          "label": "Situação",
+          "type": "single_choice",
+          "options": [
+            "Conforme",
+            "Não Conforme"
+          ]
+        },
+        {
+          "id": "cond_44_nao_conforme",
+          "label": "Se não conforme, descrever a situação:",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "tecnico",
+      "label": "Técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido_1",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "schema_version": "1.0",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "toledo_ind_e_comercio_de_britas_ltda__896_502_2014__geral__3cab20ed",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA-2026",
+  "revision": "conversao-2026-09-10-r01",
+  "profile": "BRITA_BRITAGEM",
+  "source": {
+    "filename": "TOLEDO BRITAS- 896.502-14-FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA - BRITA(1).docx",
+    "sha256": "3cab20ed226e516acdb91a9f7d50aed99f414f4989fcc587b4060ae499628095",
+    "header_snapshot": [
+      "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA-2026",
+      "Empresa: Toledo Ind. e Comércio de Britas LTDA.",
+      "Localidade: Rodovia Barra de São Francisco x Mantena, km 05, s/nº Município: B.S. F",
+      "ANM: 896.502/2014",
+      "Coordenadas UTM: __________________/__________________",
+      "Data: ____/____/______ Encarregado: ____________________ Substância: Brita Calcário"
+    ],
+    "conversion_basis": "documento-fonte enviado pela usuária"
+  },
+  "enterprise": {
+    "company": "Toledo Ind. e Comércio de Britas LTDA.",
+    "locality": "Rodovia Barra de São Francisco x Mantena, km 05, s/nº",
+    "municipality": "B.S. F",
+    "processes": [
+      {
+        "type": "ANM",
+        "number": "896.502/2014"
+      }
+    ],
+    "license": "",
+    "utm": "",
+    "substance": "",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "foreman",
+      "label": "Encarregado",
+      "type": "text"
+    },
+    {
+      "id": "substance_choice",
+      "label": "Substância",
+      "type": "multi_choice",
+      "options": [
+        "Brita",
+        "Calcário"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "acessos",
+      "number": "1",
+      "title": "ACESSOS",
+      "items": [
+        {
+          "id": "acesso_01",
+          "text": "Boas condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_02",
+          "text": "Regulares condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_03",
+          "text": "Precária, não permitindo o acesso.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_04",
+          "label": "Recomendações",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "drenagem",
+      "number": "2",
+      "title": "DRENAGEM",
+      "items": [
+        {
+          "id": "drain_01",
+          "label": "Bacia de decantação",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_02",
+          "label": "Calha(s) coletora(s)",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_03",
+          "label": "Caixas Secas",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_04",
+          "label": "Cordão de contorno",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_05",
+          "label": "Inclinação da Praça",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_06",
+          "label": "Leira de Contenção",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_07",
+          "label": "Outro",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aparencia",
+      "number": "3",
+      "title": "APARÊNCIA GERAL (LIXO, SUCATAS, EMBALAGENS, EPI’S e ETC.)",
+      "items": [
+        {
+          "id": "aparencia_01",
+          "text": "A lavra se encontra em condições adequadas de limpeza e com boa aparência geral.",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_02",
+          "text": "Armazenar os resíduos em local adequado (com piso impermeável e cobertura).",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_03",
+          "text": "Não acumular fragmentos de rocha e/ou solo dispersos na frente de lavra.",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_04",
+          "text": "Instalar pontos de coleta seletiva na área de intervenção do empreendimento.",
+          "type": "checkbox"
+        },
+        {
+          "id": "aparencia_05",
+          "text": "Recolher lixo, sucatas, EPI’s e embalagens de insumos dispersos pela lavra.",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "taludes",
+      "number": "4",
+      "title": "ESTABILIDADE DO(S) TALUDE(S)",
+      "items": [
+        {
+          "id": "talude_01",
+          "text": "Blocos soltos",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_02",
+          "text": "Isolar as bordas",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_03",
+          "text": "Inclinação negativa",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_04",
+          "text": "Material terroso no topo",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_05",
+          "text": "Risco de corrimento",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_06",
+          "label": "Recomendações",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "number": "5",
+      "title": "EQUIPAMENTOS (ESCAVADEIRA, PÁ-CARREGADEIRA E ETC.)",
+      "items": [
+        {
+          "id": "equip_01",
+          "text": "Encontram-se em condições adequadas.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_02",
+          "text": "Possuem partes móveis sem proteção.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_03",
+          "text": "Não têm indicação da capacidade de carga e/ou velocidade máxima visível no corpo do(s) mesmo(s).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_04",
+          "text": "Não protegem os operadores da exposição ao sol, chuva e/ou a refrigeração da cabine não funciona.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_05",
+          "label": "Não emitia(m) sinalização sonora",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_06",
+          "label": "Realizar manutenção quanto ao vazamento de óleo",
+          "type": "text_with_checkbox"
+        }
+      ]
+    },
+    {
+      "id": "britagem",
+      "number": "6",
+      "title": "BRITAGEM",
+      "items": [
+        {
+          "id": "britagem_01",
+          "text": "Partes móveis sem proteção.",
+          "type": "checkbox"
+        },
+        {
+          "id": "britagem_02",
+          "text": "Não possui dispositivo de desligamento das correias nos locais de acesso de funcionários.",
+          "type": "checkbox"
+        },
+        {
+          "id": "britagem_03",
+          "text": "Sistema de umidificação do(s) britador(es) e/ou peneiras sem funcionar.",
+          "type": "checkbox"
+        },
+        {
+          "id": "escadas",
+          "label": "Escada(s)",
+          "type": "multi_choice",
+          "options": [
+            "Guarda-corpo",
+            "Rodapé",
+            "Espelho entre os degraus"
+          ]
+        },
+        {
+          "id": "passarelas",
+          "label": "Passarela(s)",
+          "type": "multi_choice",
+          "options": [
+            "Guarda-corpo",
+            "Rodapé"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "explosivos",
+      "number": "7",
+      "title": "EXPLOSIVOS",
+      "items": [
+        {
+          "id": "exp_utiliza",
+          "label": "EXPLOSIVOS",
+          "type": "single_choice",
+          "options": [
+            "Utiliza",
+            "Não utiliza"
+          ]
+        },
+        {
+          "id": "exp_01",
+          "text": "Ausência de placas indicando os horários das detonações.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_02",
+          "text": "Não havia sinalizador sonoro (sirene) na frente de lavra.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_03",
+          "text": "Não se usou a sinalização sonora antes de um desmonte.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_04",
+          "text": "Não se realizava filmagem do desmonte.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_05",
+          "text": "Não se realizava o controle de entrada e saída da pedreira.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_06",
+          "label": "Outro",
+          "type": "text",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paiois",
+      "number": "8",
+      "title": "PAIÓIS",
+      "items": [
+        {
+          "id": "paiol_possui",
+          "label": "PAIÓIS",
+          "type": "single_choice",
+          "options": [
+            "Possui",
+            "Não possui"
+          ]
+        },
+        {
+          "id": "paiol_01",
+          "text": "Ausência de placas indicativas.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_02",
+          "text": "Bom aspecto visual.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_03",
+          "text": "Não estavam devidamente trancados.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_04",
+          "text": "Explosivos armazenados com acessórios.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_05",
+          "text": "Sistema de monitoramento sem funcionar.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_06",
+          "label": "Outro",
+          "type": "text",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seguranca",
+      "number": "9",
+      "title": "SEGURANÇA DO TRABALHO",
+      "items": [
+        {
+          "id": "seg_01",
+          "text": "Melhorar sinalização das vias de acesso da pedreira.",
+          "type": "checkbox"
+        },
+        {
+          "id": "seg_02",
+          "text": "Melhorar sinalização da britagem.",
+          "type": "checkbox"
+        },
+        {
+          "id": "seg_03",
+          "text": "Mangueira(s) e/ou linha(s) de distribuição de ar sem o dispositivo anti-ricocheteamento.",
+          "type": "checkbox"
+        },
+        {
+          "id": "seg_04",
+          "text": "Vasos de pressão não possuem manômetro e válvula de alívio de pressão.",
+          "type": "checkbox"
+        },
+        {
+          "id": "seg_05",
+          "text": "Funcionário(s) sem fazer uso adequado dos EPI’s (óculos, capacete, protetor auricular, luvas e máscara).",
+          "type": "checkbox"
+        },
+        {
+          "id": "seg_06",
+          "text": "Funcionário(s) realizando trabalho em altura sem os EPI’s adequados.",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "id": "obs",
+      "number": "10",
+      "title": "OBSERVAÇÕES",
+      "items": [
+        {
+          "id": "texto",
+          "label": "OBSERVAÇÕES",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "tecnico",
+      "label": "Técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ],
+  "notes": [
+    "Texto técnico mantido conforme o documento-fonte; campos estruturados apenas para permitir preenchimento no aplicativo."
+  ],
+  "report_policy": {
+    "client_report": {
+      "include_current_visit_only": true,
+      "exclude_internal_history": true,
+      "photo_policy": "PENDENTE_DE_VALIDACAO_COM_ENGENHEIROS"
+    },
+    "preserve_source_wording": true
+  },
+  "storage_policy": {
+    "retain_data_on_app_update": true,
+    "update_must_be_non_destructive": true
+  }
+}

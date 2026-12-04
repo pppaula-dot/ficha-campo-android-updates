@@ -1,0 +1,748 @@
+{
+  "schema_version": "1.0",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "empresa_de_mineracao_santa_clara_ltda__004_063_1965__geral__75b8864e",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA 2026",
+  "revision": "conversao-2026-09-14-r03",
+  "profile": "ROCHA_ORNAMENTAL_BLOCO",
+  "source": {
+    "filename": "EMP. DE MIN. SANTA CLARA -004.063-65-FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA RM 2026 - BLOCO.docx",
+    "sha256": "75b8864e7499f9902862d4a383f2109a5f4ccbec83166ed500dbeee7dc795e3c",
+    "header_snapshot": [
+      "FICHA DE ORIENTAÇÃO TÉCNICA DE LAVRA 2026",
+      "Empresa: EMPRESA DE MINERAÇÃO SANTA CLARA LTDA________________________________",
+      "Localidade: _______________________________Município: Vargem Alta-ES_____________________",
+      "ANM: 004.063/1965 LO ________________UTM: __________________________________________",
+      "Data: __________________ Substância: _______________________ Uso: _________________________",
+      "Responsável: ________________________________ Vôo recente? Sim Não-Data: _____________"
+    ],
+    "conversion_basis": "documento-fonte enviado pela usuária"
+  },
+  "enterprise": {
+    "company": "EMPRESA DE MINERAÇÃO SANTA CLARA LTDA",
+    "locality": "",
+    "municipality": "Vargem Alta-ES",
+    "processes": [
+      {
+        "type": "ANM",
+        "number": "004.063/1965"
+      }
+    ],
+    "license": "",
+    "utm": "",
+    "substance": "",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "use",
+      "label": "Uso",
+      "type": "text"
+    },
+    {
+      "id": "responsible",
+      "label": "Responsável",
+      "type": "text"
+    },
+    {
+      "id": "recent_flight",
+      "label": "Voo recente?",
+      "type": "single_choice",
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "companion_date": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "acessos",
+      "number": "1",
+      "title": "ACESSOS",
+      "items": [
+        {
+          "id": "acesso_01",
+          "text": "Boas condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_02",
+          "text": "Regulares condições de tráfego.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_03",
+          "text": "Precária, não permitindo o acesso.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_04",
+          "text": "Não estavam e/ou são umidificados.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_05",
+          "text": "Largura da(s) via(s) < 1,5x a largura do maior veículo.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_06",
+          "text": "Leira com altura < 0,5x o diâmetro do pneu maior veículo.",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_07",
+          "text": "Não existem pontos de ultrapassagem (baias).",
+          "type": "checkbox"
+        },
+        {
+          "id": "acesso_08",
+          "label": "Outro",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "drenagem",
+      "number": "2",
+      "title": "SISTEMA DE DRENAGEM",
+      "items": [
+        {
+          "id": "drain_01",
+          "label": "Bacia de decantação",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_02",
+          "label": "Calha(s) coletora(s)",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_03",
+          "label": "Caixas Secas",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_04",
+          "label": "Cordão de contorno",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_05",
+          "label": "Inclinação da Praça",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_06",
+          "label": "Leira de Contenção",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        },
+        {
+          "id": "drain_07",
+          "label": "Outro",
+          "type": "multi_choice",
+          "options": [
+            "Manutenção",
+            "Implantar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "placa",
+      "number": "3",
+      "title": "DADOS DA PLACA DO EMPREENDIMENTO",
+      "items": [
+        {
+          "id": "placa_01",
+          "label": "Responsável Técnico",
+          "type": "text"
+        },
+        {
+          "id": "placa_02",
+          "label": "CREA",
+          "type": "text"
+        },
+        {
+          "id": "placa_03",
+          "label": "ANM",
+          "type": "text"
+        },
+        {
+          "id": "placa_04",
+          "label": "TÍTULO",
+          "type": "text"
+        },
+        {
+          "id": "placa_05",
+          "label": "LICENÇA",
+          "type": "text"
+        },
+        {
+          "id": "placa_06",
+          "label": "COORDENADAS",
+          "type": "text"
+        },
+        {
+          "id": "placa_07",
+          "label": "Obs.",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "esteril",
+      "number": "4",
+      "title": "DEPÓSITO DE ESTÉREIS",
+      "items": [
+        {
+          "id": "esteril_01",
+          "text": "Existem fragmentos de rocha com volume ≥ 3,0 m3.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_02",
+          "text": "Área(s) de basculamento sem leira de contenção na(s) borda(s).",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_03",
+          "text": "Área(s) de basculamento sem sinalização.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_04",
+          "text": "Não possui inclinação suave da borda para o interior (sentido da lavra e/ou sistema de drenagem).",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_05",
+          "text": "Instalar e/ou melhorar a contenção na base do depósito, a fim de evitar a dispersão dos estéreis.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_06",
+          "text": "Cobrir a(s) parte(s) inativa(s) do(s) depósito(s) com solo e revegetar.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_07",
+          "text": "Existe muro de gravidade no final do depósito.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_08",
+          "text": "Há sinalização na área de deposição.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_09",
+          "text": "Há presença de solo no depósito.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_10",
+          "text": "Águas pluviais correm em sentido ao depósito.",
+          "type": "checkbox"
+        },
+        {
+          "id": "esteril_11",
+          "label": "Obs.",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "frente",
+      "number": "5",
+      "title": "FRENTE DE LAVRA",
+      "items": [
+        {
+          "id": "frente_01",
+          "text": "EPI’s, sucatas e embalagens de insumos dispersos.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_02",
+          "text": "Fragmentos de rocha e/ou solo em grande quantidade na praça.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_03",
+          "text": "Trabalhador(es) sem fazer uso adequado dos EPI’s",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_04",
+          "text": "Trabalhador(es) em plano inclinado sem fazer uso adequado do cinto paraquedista.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_05",
+          "text": "Não havia ou em quantidade insuficiente, proteção contra radiação UV (guarda-sol e/ou abrigo móvel).",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_06",
+          "label": "Escada(s) em desacordo com as normas nas",
+          "type": "multi_choice",
+          "options": [
+            "Prancha(s)",
+            "Quadrote(s)",
+            "Plano inclinado"
+          ]
+        },
+        {
+          "id": "frente_07",
+          "label": "Corte por fio diamantado sem",
+          "type": "multi_choice",
+          "options": [
+            "isolamento",
+            "sinalização"
+          ]
+        },
+        {
+          "id": "frente_08",
+          "label": "Dispositivo anti-ricocheteamento ausente nas",
+          "type": "multi_choice",
+          "options": [
+            "Mangueira(s)",
+            "Linha(s) de distribuição"
+          ]
+        },
+        {
+          "id": "frente_09",
+          "label": "Guarda-corpo na(s) crista(s) da(s) bancada(s) em",
+          "type": "multi_choice",
+          "options": [
+            "Quantidade insuficiente",
+            "Inexistente"
+          ]
+        },
+        {
+          "id": "frente_10",
+          "text": "Ausência de placas de sinalização de trânsito no interior da mina.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_11",
+          "text": "Cabos-de-aço em más condições de uso.",
+          "type": "checkbox"
+        },
+        {
+          "id": "frente_12",
+          "label": "Outros",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "number": "6",
+      "title": "EQUIPAMENTOS",
+      "items": [
+        {
+          "id": "equip_01",
+          "text": "Não protegem os operadores da exposição ao sol, chuva e/ou a refrigeração da cabine não funciona.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_02",
+          "text": "Transporte irregular de pessoas em equipamento (escavadeira, carregadeira, caçamba, carroceira e etc.).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_03",
+          "text": "Não têm indicação da capacidade de carga e/ou velocidade máxima no(s) seu(s) corpo(s).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_04",
+          "text": "Não possuem extintor de incêndio preso a um suporte devidamente fixado(s) no(s) seu(s) corpo(s).",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_05",
+          "text": "Extintor de incêndio fora do prazo de validade.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_06",
+          "text": "Manutenção realizada em local inadequado.",
+          "type": "checkbox"
+        },
+        {
+          "id": "equip_07",
+          "label": "Apresentava(m) vazamento(s) de óleo",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_08",
+          "label": "Não emitia(m) sinalização sonora de marcha a ré",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_09",
+          "label": "Parte(s) móvel(is) sem proteção",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_10",
+          "label": "Pneus em más condições de uso",
+          "type": "text_with_checkbox"
+        },
+        {
+          "id": "equip_11",
+          "label": "Obs.",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "taludes",
+      "number": "7",
+      "title": "ESTABILIDADE DO(S) TALUDE(S)",
+      "items": [
+        {
+          "id": "talude_01",
+          "text": "Fragmentos de rocha na(s) crista(s)",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_02",
+          "text": "Fragmentos de rocha soltos no talude",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_03",
+          "text": "Material terroso no topo",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_04",
+          "text": "Inclinação negativa",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_05",
+          "text": "Capeado solto",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_06",
+          "text": "Risco de escorregamento",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_07",
+          "text": "Sistema de fraturas acentuado",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_08",
+          "text": "Escoamento de água nas fraturas",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_09",
+          "text": "Recalque observado na fratura",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_10",
+          "text": "Surgimento de novas fraturas",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_11",
+          "text": "Abertura das fraturas existentes",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_12",
+          "text": "Outros",
+          "type": "checkbox"
+        },
+        {
+          "id": "talude_13",
+          "label": "Recomendações",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "explosivos",
+      "number": "8",
+      "title": "EXPLOSIVOS",
+      "items": [
+        {
+          "id": "exp_utiliza",
+          "label": "EXPLOSIVOS",
+          "type": "single_choice",
+          "options": [
+            "Utiliza",
+            "Não utiliza"
+          ]
+        },
+        {
+          "id": "exp_01",
+          "text": "Ausência de sinalização com os horários de desmonte.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_02",
+          "text": "Não havia sinalizador sonoro (sirene) na frente de lavra.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_03",
+          "text": "Não se usa sinalização sonora antes de um desmonte.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_04",
+          "text": "Não se realizava filmagem do desmonte.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_05",
+          "text": "Não se realiza o controle de entrada e saída da mina.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        },
+        {
+          "id": "exp_06",
+          "text": "Possui blaster para detonações.",
+          "type": "checkbox",
+          "visible_if": {
+            "exp_utiliza": "Utiliza"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paiois",
+      "number": "9",
+      "title": "PAIÓIS",
+      "items": [
+        {
+          "id": "paiol_possui",
+          "label": "PAIÓIS",
+          "type": "single_choice",
+          "options": [
+            "Possui",
+            "Não possui"
+          ]
+        },
+        {
+          "id": "paiol_01",
+          "text": "Observado produtos controlados fora dos paióis",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_02",
+          "text": "Ausência de placas indicativas.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_03",
+          "label": "Extintor de incêndio",
+          "type": "multi_choice",
+          "options": [
+            "Sem",
+            "vencido."
+          ],
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_04",
+          "text": "Não estavam devidamente trancados.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_05",
+          "text": "Encontram-se desimpedidos em um raio mínimo de 5 m ao redor.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_06",
+          "text": "Explosivos armazenados com acessórios.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_07",
+          "text": "Sistema de monitoramento sem funcionar.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        },
+        {
+          "id": "paiol_08",
+          "text": "Encontram-se com vegetação no entorno.",
+          "type": "checkbox",
+          "visible_if": {
+            "paiol_possui": "Possui"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sinalizacao",
+      "number": "10",
+      "title": "SINALIZAÇÃO DE TRÂNSITO",
+      "items": [
+        {
+          "id": "placas",
+          "label": "Pontos de sinalização",
+          "type": "repeatable_table",
+          "columns": [
+            {
+              "id": "ponto",
+              "label": "PONTO DE REFERÊNCIA",
+              "type": "text"
+            },
+            {
+              "id": "placa",
+              "label": "PLACA",
+              "type": "text"
+            },
+            {
+              "id": "instalado",
+              "label": "INSTALADO",
+              "type": "single_choice",
+              "options": [
+                "Sim",
+                "Não"
+              ]
+            },
+            {
+              "id": "coordenadas",
+              "label": "COORDENADAS",
+              "type": "coordinate_pair"
+            }
+          ],
+          "min_rows": 0,
+          "max_rows": 30
+        },
+        {
+          "id": "obs",
+          "label": "Obs.",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "determinacoes",
+      "number": "11",
+      "title": "DETERMINAÇÕES",
+      "items": [
+        {
+          "id": "texto",
+          "label": "DETERMINAÇÕES",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "providencias",
+      "number": "12",
+      "title": "PROVIDÊNCIAS",
+      "items": [
+        {
+          "id": "texto",
+          "label": "PROVIDÊNCIAS",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "tecnico",
+      "label": "Técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido_1",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ],
+  "notes": [
+    "Texto técnico mantido conforme o documento-fonte; campos estruturados apenas para permitir preenchimento no aplicativo."
+  ],
+  "report_policy": {
+    "client_report": {
+      "include_current_visit_only": true,
+      "exclude_internal_history": true,
+      "photo_policy": "PENDENTE_DE_VALIDACAO_COM_ENGENHEIROS"
+    },
+    "preserve_source_wording": true
+  },
+  "storage_policy": {
+    "retain_data_on_app_update": true,
+    "update_must_be_non_destructive": true
+  }
+}

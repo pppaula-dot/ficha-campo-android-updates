@@ -1,0 +1,586 @@
+{
+ "versao": 1,
+ "atualizado": "2026-12-04",
+ "grupos": [
+  {
+   "id": "ambiental",
+   "nome": "Ambiental",
+   "fichas": [
+    {
+     "arquivo": "67_MONTE_DOURO_ACOMP_IEMA_37626647_LO_172_2019.ficha",
+     "empresa": "MONTE D’ OURO MINERAÇÃO LTDA.",
+     "processo": "IEMA 37626647 / ANM 896.328/2006",
+     "detalhe": "L.O. 172/2019",
+     "sha256": "f4146892c20db8d685844f8f3eb87c843d7603a910cc4e187aa95b671137b9d2",
+     "bytes": 39043
+    },
+    {
+     "arquivo": "68_MONTE_DOURO_ACOMP_IEMA_0000513_2025_RLO_000160_2026_D.ficha",
+     "empresa": "MONTE D’ OURO MINERAÇÃO LTDA.",
+     "processo": "IEMA 0000513/2025 / ANM 896.328/2006",
+     "detalhe": "RLO Nº 000160/2026-D — validade 31/03/2032",
+     "sha256": "2ad64c1705fa52c54d2541a21e5cb70c6b10af5460dd0c95bbdc9c04c7093400",
+     "bytes": 57656
+    },
+    {
+     "arquivo": "69_PEMAGRAN_ACOMP_IEMA_1229_2024_LO_0349_2025_ANM_896_002_2010.ficha",
+     "empresa": "PEMAGRAN MINERAÇÃO S/A.",
+     "processo": "IEMA 1229/2024 / ANM 896.002/2010",
+     "detalhe": "L.O. 0349/2025 — vencimento 07/08/2031",
+     "sha256": "0243e23ff4070dd7df9d7f45212cc37eb3ec3d877501a4c0cf5745063ac752f2",
+     "bytes": 56929
+    },
+    {
+     "arquivo": "70_CTRNV_IEMA_24838721_LO_266_2014.ficha",
+     "empresa": "CTR - Centro de Tratamento de Resíduos de Nova Venécia S/A",
+     "processo": "IEMA 24838721",
+     "detalhe": "L.O. nº 266/2014",
+     "sha256": "55fb77e86501d53d2a67fe880dd94ddbb172ee1f69d53b2bd2dd57cf80f7e97e",
+     "bytes": 2718
+    },
+    {
+     "arquivo": "71_PEMAGRAN_ACOMP_IEMA_0086_2025_LO_0347_2025_ANM_896_002_2010.ficha",
+     "empresa": "PEMAGRAN MINERAÇÃO S/A.",
+     "processo": "IEMA 0086/2025 / ANM 896.002/2010",
+     "detalhe": "L.O. 0347/2025 — vencimento 06/08/2031",
+     "sha256": "c963163736f86c28ee828251b84f34f60293b3099980faa7f97e3dae20d4d529",
+     "bytes": 57854
+    }
+   ]
+  },
+  {
+   "id": "mineracao",
+   "nome": "Mineração",
+   "fichas": [
+    {
+     "arquivo": "01_AREAL_SAO_DOMINGOS_LTDA__DNPM_896_327_2004.ficha",
+     "empresa": "AREAL SÃO DOMINGOS LTDA.",
+     "processo": "DNPM 896.327/2004",
+     "detalhe": "",
+     "sha256": "a2bb33cbf3b6c31a331a6a7cc2b0079b65f97467733ca9c9d1a0134121d3f83e",
+     "bytes": 8405
+    },
+    {
+     "arquivo": "02_AREPEDRA_BORLINI_LTDA__DNPM_896_546_1999.ficha",
+     "empresa": "AREPEDRA BORLINI LTDA.",
+     "processo": "DNPM 896.546/1999",
+     "detalhe": "",
+     "sha256": "d4dcbe1a0c974e79b6798ff142f08abcb97b6057a00350929f1c4e81e7a29d96",
+     "bytes": 8270
+    },
+    {
+     "arquivo": "03_AROGRAN_GRANITOS_LTDA__ANM_896_311_2002.ficha",
+     "empresa": "AROGRAN GRANITOS LTDA",
+     "processo": "ANM 896.311/2002",
+     "detalhe": "",
+     "sha256": "2409dfd68cc1f0dcefded6d8e5b592dff5e40132fab8c3909a4aa2a8faecd9f9",
+     "bytes": 19457
+    },
+    {
+     "arquivo": "04_AROGRAN_GRANITOS_LTDA__ANM_896_328_1998.ficha",
+     "empresa": "AROGRAN GRANITOS LTDA",
+     "processo": "ANM 896.328/1998",
+     "detalhe": "",
+     "sha256": "46c9d5f70e11a6e749bb41e3feaaa449e75d9e823314373871eb3c3c6130d0a5",
+     "bytes": 19457
+    },
+    {
+     "arquivo": "05_AROGRAN_GRANITOS_LTDA__ANM_896_330_1998.ficha",
+     "empresa": "AROGRAN GRANITOS LTDA",
+     "processo": "ANM 896.330/1998",
+     "detalhe": "",
+     "sha256": "6a6f7babf06d3cf2ed28f512cf78e2c9e89bc274465f1b7e65226a56868395a0",
+     "bytes": 19433
+    },
+    {
+     "arquivo": "06_AROGRAN_GRANITOS_LTDA__ANM_896_660_2002.ficha",
+     "empresa": "AROGRAN GRANITOS LTDA",
+     "processo": "ANM 896.660/2002",
+     "detalhe": "",
+     "sha256": "1d66d7c1ed49f3216d0811feba3769b9c8cb3086902e4b82fee8d81741f11fb8",
+     "bytes": 19430
+    },
+    {
+     "arquivo": "07_BRITANORTE_LTDA__DNPM_896_187_2000.ficha",
+     "empresa": "BRITANORTE LTDA",
+     "processo": "DNPM 896.187/2000",
+     "detalhe": "",
+     "sha256": "e1c090c61214ba35bcb5605790e68f47d57269eca85e6301b4200f3129ed008d",
+     "bytes": 12914
+    },
+    {
+     "arquivo": "08_DELTA_MINERACAO_LTDA__ANM_890_144_1988_ANEXO_COMUNICACAO.ficha",
+     "empresa": "DELTA MINERAÇÃO LTDA",
+     "processo": "ANM 890.144/1988",
+     "detalhe": "",
+     "sha256": "731b24c2c2041a5de112eb2efab5cef92e6fe2cbbce9df5037277f1bf37dd246",
+     "bytes": 3154
+    },
+    {
+     "arquivo": "09_DELTA_MINERACAO_LTDA__ANM_890_144_1988.ficha",
+     "empresa": "DELTA MINERAÇÃO LTDA",
+     "processo": "ANM 890.144/1988",
+     "detalhe": "112/2025/IEMA",
+     "sha256": "e1e7dd751256773e12a92a45c8993020c611eedc27ba63cc9f49d1d67cf7e653",
+     "bytes": 20248
+    },
+    {
+     "arquivo": "10_EMBRAMAR_EMPRESA_BRASILEIRA_DE_MARMORES_LTDA__ANM_890_196_1981.ficha",
+     "empresa": "EMBRAMAR EMPRESA BRASILEIRA DE MÁRMORES LTDA",
+     "processo": "ANM 890.196/1981",
+     "detalhe": "",
+     "sha256": "a797f1f0e0552def93111ffa86add6d9c3ee7774537305cc13212a7d9c77e2b5",
+     "bytes": 19543
+    },
+    {
+     "arquivo": "11_EMPRESA_DE_MINERACAO_SANTA_CLARA_LTDA__ANM_004_063_1965.ficha",
+     "empresa": "EMPRESA DE MINERAÇÃO SANTA CLARA LTDA",
+     "processo": "ANM 004.063/1965",
+     "detalhe": "",
+     "sha256": "a99c1bde0bd0a2f76550c0d918cb4cbe5dcbf51225363a41f70e05982ac4ad7d",
+     "bytes": 19540
+    },
+    {
+     "arquivo": "12_EXTRACAO_IPIRANGA_LTDA__ANM_890_080_1982.ficha",
+     "empresa": "EXTRAÇÃO IPIRANGA LTDA",
+     "processo": "ANM 890.080/1982",
+     "detalhe": "",
+     "sha256": "a51604ac7454deccf4077193c7ea5f9507843afad34c35adbb9cd7627caa177c",
+     "bytes": 19372
+    },
+    {
+     "arquivo": "13_FORTALEZA_ROCHAS_ORNAMENTAIS_LTDA__ANM_896_250_2005.ficha",
+     "empresa": "FORTALEZA ROCHAS ORNAMENTAIS LTDA",
+     "processo": "ANM 896.250/2005",
+     "detalhe": "",
+     "sha256": "21bcf66a148911fed1847708308780562310690cf344e0e7576cef821285264d",
+     "bytes": 19492
+    },
+    {
+     "arquivo": "14_GRAMABRIL_GRANITOS_E_MARMORES_BEIRA_RIO_LTDA__ANM_896_341_2010.ficha",
+     "empresa": "GRAMABRIL GRANITOS E MÁRMORES BEIRA RIO LTDA",
+     "processo": "ANM 896.341/2010",
+     "detalhe": "",
+     "sha256": "7f28d566408b23502ff03ecefee53831feed247c905cc0503b427a32be48e43c",
+     "bytes": 19512
+    },
+    {
+     "arquivo": "15_GRANEX_DO_BRASIL_LTDA__ANM_896_316_2003.ficha",
+     "empresa": "GRANEX DO BRASIL LTDA",
+     "processo": "ANM 896.316/2003",
+     "detalhe": "",
+     "sha256": "b2e2b48c3bce653f718a58198eb9576b4ded0990acd5b3b0621f9acd8108e397",
+     "bytes": 19483
+    },
+    {
+     "arquivo": "16_GRANITOS_BETINE_LTDA__ANM_896_237_11_ANM_896_151_17.ficha",
+     "empresa": "GRANITOS BETINE LTDA",
+     "processo": "ANM 896.237/11 / ANM 896.151/17",
+     "detalhe": "",
+     "sha256": "82ba2b9d0cf3a275e33ac84ac1b8eb292d0461de4b96c1f041e0f313d1bb9b4d",
+     "bytes": 19532
+    },
+    {
+     "arquivo": "17_GRANITOS_LARANJEIRA_LTDA__ANM_890_361_1984.ficha",
+     "empresa": "GRANITOS LARANJEIRA LTDA",
+     "processo": "ANM 890.361/1984",
+     "detalhe": "",
+     "sha256": "eb7b1e0c80212103b2ae5d7da351c7bd54759eaeaac24924ec428711ef402c0d",
+     "bytes": 19457
+    },
+    {
+     "arquivo": "18_GRANSAL_GRANITOS_ARACRUZ_LTDA__ANM_896_574_2001.ficha",
+     "empresa": "GRANSAL GRANITOS ARACRUZ LTDA",
+     "processo": "ANM 896.574/2001",
+     "detalhe": "LO 41/2025",
+     "sha256": "2cfee900ed59c014652173dc3a58e912eb7e1aa76c40d3965d01c375e7914b0f",
+     "bytes": 19891
+    },
+    {
+     "arquivo": "19_ICE_MINERACAO_LTDA__ANM_832_303_1996.ficha",
+     "empresa": "ICE MINERAÇÃO LTDA",
+     "processo": "ANM 832.303-1996",
+     "detalhe": "",
+     "sha256": "208edea4f2fa1261655e11c233eba6eb01605cf0be1bcb071612b43aa7cdd48e",
+     "bytes": 19443
+    },
+    {
+     "arquivo": "20_INDUSTRIA_DE_MARMORES_CAVALIERE_LTDA__ANM_801_359_1972.ficha",
+     "empresa": "INDÚSTRIA DE MÁRMORES CAVALIERE LTDA",
+     "processo": "ANM 801.359/1972",
+     "detalhe": "",
+     "sha256": "5e3409c34ac159b2409f61e34b42d0d3e453085da75f8df574fba30eca155a7b",
+     "bytes": 19540
+    },
+    {
+     "arquivo": "21_MADEMAG_MINERACAO_LTDA__ANM_896_273_2000.ficha",
+     "empresa": "MADEMAG MINERAÇÃO LTDA",
+     "processo": "ANM 896.273/2000",
+     "detalhe": "",
+     "sha256": "dcc7d4d63e0b7b7aa140177801a9505a169b6f80decf4e9e98e9367894251874",
+     "bytes": 19553
+    },
+    {
+     "arquivo": "22_MBC_MATERIAIS_BASICOS_PARA_CONSTRUCAO_LTDA__ANM_830_864_2009.ficha",
+     "empresa": "MBC MATERIAIS BÁSICOS PARA CONSTRUÇÃO LTDA.",
+     "processo": "ANM 830.864/2009",
+     "detalhe": "",
+     "sha256": "e20ae66e067ccf57f81c5e2d219f879856c4992f839a60b880f501994714c9ad",
+     "bytes": 9792
+    },
+    {
+     "arquivo": "23_MBC_MATERIAIS_BASICOS_PARA_CONSTRUCAO_LTDA__ANM_832_058_1997_ANM_830_864_2009.ficha",
+     "empresa": "MBC MATERIAIS BÁSICOS PARA CONSTRUÇÃO LTDA.",
+     "processo": "ANM 832.058/1997 / ANM 830.864/2009",
+     "detalhe": "",
+     "sha256": "15827edfd9c8c86c9bb56ceefab193b592b872a8e5ba1092cd8361e31f133396",
+     "bytes": 9896
+    },
+    {
+     "arquivo": "24_MINERASUL_INDUSTRIA_E_COMERCIO_DE_AGREGADOS_LTDA__ANM_890_232_80_ANM_890_045_86_ANM_890_103_89_ANM_896_354_05.ficha",
+     "empresa": "MINERASUL INDÚSTRIA E COMÉRCIO DE AGREGADOS LTDA",
+     "processo": "ANM 890.232/80 / ANM 890.045/86 / ANM 890.103/89 / ANM 896.354/05",
+     "detalhe": "",
+     "sha256": "b242e02695e35351c84772037957eb50140837b523584fefae2e3e2fe6ab9016",
+     "bytes": 19609
+    },
+    {
+     "arquivo": "25_MINERACAO_ESPIRITO_SANTO__ANM_007_387_1958.ficha",
+     "empresa": "MINERAÇÃO ESPÍRITO SANTO",
+     "processo": "ANM 007.387/1958",
+     "detalhe": "",
+     "sha256": "5863d5336927791435459a68ee47a7b8c15b885e3e491255f2a6f9bff07dbb29",
+     "bytes": 19360
+    },
+    {
+     "arquivo": "26_MINERACAO_FARDIN_E_DEPRA_LTDA__ANM_008_786_1956_FRENTE_AZULADO.ficha",
+     "empresa": "MINERAÇÃO FARDIN & DEPRÁ LTDA",
+     "processo": "ANM 008.786/1956",
+     "detalhe": "AZULADO",
+     "sha256": "7ac411a8cb638496e3c1297a31395774bf7bd7e841ba141bcbb2d9450ec54705",
+     "bytes": 19648
+    },
+    {
+     "arquivo": "27_MINERACAO_FARDIN_E_DE_PRA_LTDA__ANM_008_786_1956_FRENTE_PORTINARI.ficha",
+     "empresa": "MINERAÇÃO FARDIN & DE PRÁ LTDA",
+     "processo": "ANM 008.786/1956",
+     "detalhe": "PORTINARI",
+     "sha256": "230976a2f7798870bd7a28a1def791549cf34f269adef4a7ca4aab00ebcd6470",
+     "bytes": 19659
+    },
+    {
+     "arquivo": "28_MINERACAO_MARIANELLI_LTDA__ANM_896_167_2001.ficha",
+     "empresa": "MINERAÇÃO MARIANELLI LTDA",
+     "processo": "ANM 896.167/2001",
+     "detalhe": "",
+     "sha256": "59869d17b9e891e10d6d80f2e98b7e65d2aa7870a12da9fb433f122f1d38696f",
+     "bytes": 19522
+    },
+    {
+     "arquivo": "29_MINERACAO_MARIANELLI_LTDA__ANM_830_877_2019.ficha",
+     "empresa": "MINERAÇÃO MARIANELLI LTDA",
+     "processo": "ANM 830.877/2019",
+     "detalhe": "LAS-RAS 4727",
+     "sha256": "b2774a551c6560012afbcf6e41bfb98bea7be1e328bc757720970b9cf510f7e9",
+     "bytes": 19823
+    },
+    {
+     "arquivo": "30_MINERACAO_MARIANELLI_LTDA__ANM_890_511_1989.ficha",
+     "empresa": "MINERAÇÃO MARIANELLI LTDA",
+     "processo": "ANM 890.511/1989",
+     "detalhe": "",
+     "sha256": "2696b5e97bc2cdf6153b51c61922425abbe54d60b6970691541c5bb746fb4449",
+     "bytes": 19527
+    },
+    {
+     "arquivo": "31_MINERACAO_SANGALI_LTDA__ANM_896_861_2008.ficha",
+     "empresa": "MINERAÇÃO SANGALI LTDA.",
+     "processo": "ANM 896.861/2008",
+     "detalhe": "",
+     "sha256": "99fcf7c770f526607202407933c3858e3aa415b33bef39ab12c559f25dd1e0b5",
+     "bytes": 13096
+    },
+    {
+     "arquivo": "32_MINERACAO_SAO_JOSE_LTDA__ANM_830_066_2001.ficha",
+     "empresa": "MINERAÇÃO SÃO JOSÉ LTDA",
+     "processo": "ANM 830.066/2001",
+     "detalhe": "",
+     "sha256": "a2617ec3b05e69ddf78005faa658444d079a44f0f875972b3c4cb9f9027352a4",
+     "bytes": 19557
+    },
+    {
+     "arquivo": "33_MONTE_DOURO_MINERACAO_LTDA__ANM_896_328_2006.ficha",
+     "empresa": "MONTE D’OURO MINERAÇÃO LTDA",
+     "processo": "ANM 896.328/2006",
+     "detalhe": "",
+     "sha256": "9558157dacc175efefb18321d00006e645df2d600d5de47ab91eed5c4c5d224b",
+     "bytes": 17995
+    },
+    {
+     "arquivo": "34_NOVA_ERA_MINERACAO_LTDA__ANM_896_416_2014.ficha",
+     "empresa": "NOVA ERA MINERAÇÃO LTDA.",
+     "processo": "ANM 896.416/2014",
+     "detalhe": "LO 74/2020",
+     "sha256": "7b1899a658b87caf5a4698e018a3bab90dad48c97ea17f5a16b45eb6a004d093",
+     "bytes": 13195
+    },
+    {
+     "arquivo": "35_PEDRA_NORTE_MINERACAO_LTDA__ANM_896_527_1998.ficha",
+     "empresa": "PEDRA NORTE MINERAÇÃO LTDA",
+     "processo": "ANM 896.527/1998",
+     "detalhe": "",
+     "sha256": "15fd849da505a4a0215eeba6166d41c78c4f649ba5f80802d7340006fdce2187",
+     "bytes": 19514
+    },
+    {
+     "arquivo": "36_PEDREIRA_ARACRUZ_LTDA__ANM_890_161_1981.ficha",
+     "empresa": "PEDREIRA ARACRUZ LTDA.",
+     "processo": "ANM 890.161/1981",
+     "detalhe": "",
+     "sha256": "1fe62301291d4c89f460fd263717baf58736a90c309c1f810e13a6dc3d6fc4b0",
+     "bytes": 12903
+    },
+    {
+     "arquivo": "37_PEDREIRA_ITARANA_LTDA__DNPM_896_367_2014.ficha",
+     "empresa": "PEDREIRA ITARANA LTDA.",
+     "processo": "DNPM 896.367/2014",
+     "detalhe": "",
+     "sha256": "09ef996a5ad42306020195257741ebc8d5b6b642d7da5d119d106d14a63eb735",
+     "bytes": 8386
+    },
+    {
+     "arquivo": "38_PEDREIRA_JOAO_NEIVA_LTDA__ANM_890_189_1989.ficha",
+     "empresa": "PEDREIRA JOÃO NEIVA LTDA.",
+     "processo": "ANM 890.189/1989",
+     "detalhe": "86/2022",
+     "sha256": "d6fdb8a55aebf0f1c713740e64f0e8ff2d3048de6f732c081dbe80c50da84b0b",
+     "bytes": 13503
+    },
+    {
+     "arquivo": "39_PEMAGRAN_MINERACAO_S_A__ANM_890_007_1989.ficha",
+     "empresa": "PEMAGRAN MINERAÇÃO S/A",
+     "processo": "ANM 890.007/1989",
+     "detalhe": "",
+     "sha256": "6ae0b0e2b7294f5fa5e71f7d6d7dd941a6d9aadd77dbc2b8d3214cfee45fc0d0",
+     "bytes": 19483
+    },
+    {
+     "arquivo": "40_PEMAGRAN_MINERACAO_S_A__ANM_896_002_2010.ficha",
+     "empresa": "PEMAGRAN MINERAÇÃO S/A",
+     "processo": "ANM 896.002/2010",
+     "detalhe": "",
+     "sha256": "c8538299edbb5026031ee410cc2af26fdb87c374c710c4bdb2189f8b842b4aaf",
+     "bytes": 19455
+    },
+    {
+     "arquivo": "41_QUARTZBLUE_MINERACAO_LTDA__ANM_800_422_2011_FRENTE_F1.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.422/2011",
+     "detalhe": "F1 — 65/2023/SEMACE",
+     "sha256": "a5a0921ad150a5e3aac2040f57fea832337ae3a739cfcb66ddbe7ae8dcefe112",
+     "bytes": 20387
+    },
+    {
+     "arquivo": "42_QUARTZBLUE_MINERACAO_LTDA__ANM_800_527_2012.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.527/2012",
+     "detalhe": "",
+     "sha256": "dc25b1d27ee4312a95154daab9f8ca6c1f0f15acc37f6e6008256d90433e1f04",
+     "bytes": 20295
+    },
+    {
+     "arquivo": "43_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_11.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "11 — 144/2020/SEMACE",
+     "sha256": "4407b4ad430d4f7a08661bd0dca93d986970f03b6ae18c2131d48fd02911e3e8",
+     "bytes": 20440
+    },
+    {
+     "arquivo": "44_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_15.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "15 — 144/2020/SEMACE",
+     "sha256": "c251599c86e38982bf2ab863c51b1fe541ef7836528186158c5cc53eba9e7949",
+     "bytes": 20440
+    },
+    {
+     "arquivo": "45_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_17.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "17 — 144/2020/SEMACE",
+     "sha256": "0de8dbebb9c394e3fcfc7f04e2eb24c02e0ab1d2968617fd0dfa91c145bf97d4",
+     "bytes": 20420
+    },
+    {
+     "arquivo": "46_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_03.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "03 — 144/2020/SEMACE",
+     "sha256": "cef698401e2f25552024317d57a99e9ca0973f7a6b9c7ef5b1afbc8d569e6aeb",
+     "bytes": 20438
+    },
+    {
+     "arquivo": "47_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_03_N3.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "03-N3 — 144/2020/SEMACE",
+     "sha256": "5bd53a81e0ea0702ade34186c53699eb6ccdf82d380e058812e9e215ae688c98",
+     "bytes": 20429
+    },
+    {
+     "arquivo": "48_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_03_N4.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "03-N4 — 144/2020/SEMACE",
+     "sha256": "7966696507c75075134b98b3398e19126b16720b6e234505d419c240c16c45c7",
+     "bytes": 20429
+    },
+    {
+     "arquivo": "49_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_05.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "05 — 144/2020/SEMACE",
+     "sha256": "a0cafc7d9bb47b1754e2cfee2990bd9490ce351a2aee8bd9921fe5dda545a46f",
+     "bytes": 20439
+    },
+    {
+     "arquivo": "50_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_07.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "07 — 144/2020/SEMACE",
+     "sha256": "1f6486b15b49910fd5e9347a527d8bebc26afcd8ec883d0281ae741670ec12f2",
+     "bytes": 20439
+    },
+    {
+     "arquivo": "51_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_09.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "09 — 144/2020/SEMACE",
+     "sha256": "96ad51f61c3c06cafe82c3cd2bbd96087efe96e6ecccc7d9f3ce193021b2b8aa",
+     "bytes": 20438
+    },
+    {
+     "arquivo": "52_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_G_01.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "G-01 — 144/2020/SEMACE",
+     "sha256": "31bb3edb261bacc62712e38323bdc63c6db91b1759a8b969644a46969e1c4c02",
+     "bytes": 20427
+    },
+    {
+     "arquivo": "53_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009_FRENTE_G_03.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "G-03 — 144/2020/SEMACE",
+     "sha256": "3e903b04f8fa88ab04090d0dca65e439fdcabae92644b6e8e69e802125812d73",
+     "bytes": 20427
+    },
+    {
+     "arquivo": "54_QUARTZBLUE_MINERACAO_LTDA__ANM_800_491_2009.ficha",
+     "empresa": "QUARTZBLUE MINERAÇÃO LTDA",
+     "processo": "ANM 800.491/2009",
+     "detalhe": "144/2020/SEMACE",
+     "sha256": "fd2cc1bdcec503eafa290b8630a8f34a83a22605fc9e4d554aec6667b0166bd1",
+     "bytes": 20416
+    },
+    {
+     "arquivo": "55_R_C_CARVALHO_MINERACAO_POR_DO_SOL_LTDA__ANM_832_766_2021.ficha",
+     "empresa": "R C CARVALHO - MINERACAO POR DO SOL LTDA",
+     "processo": "ANM 832.766/2021",
+     "detalhe": "LAS-RAS 51864",
+     "sha256": "5618e880798e9b49f3fc3256cd9f8e4fd6846f8803b280ea10b5799eeede894c",
+     "bytes": 19847
+    },
+    {
+     "arquivo": "56_REMEN_MINERACAO_LTDA__ANM_003_342_1960.ficha",
+     "empresa": "REMEN MINERAÇÃO LTDA",
+     "processo": "ANM 003.342/1960",
+     "detalhe": "",
+     "sha256": "2f61ad88430be7a3bdd5e41eaf186bc97ff1e583e6105ca47f720e86c809ea8b",
+     "bytes": 19351
+    },
+    {
+     "arquivo": "57_S_E_C_GRAN_MINERACAO_LTDA__ANM_896_171_2006.ficha",
+     "empresa": "S & C GRAN MINERAÇÃO LTDA",
+     "processo": "ANM 896.171/2006",
+     "detalhe": "SABADINI",
+     "sha256": "08d148c780a74564727cac1d1df0f0d748294502c4022f346c65eee578b9f02d",
+     "bytes": 19566
+    },
+    {
+     "arquivo": "58_SERRA_AZUL_GRANITOS_LTDA__ANM_890_218_1983.ficha",
+     "empresa": "SERRA AZUL GRANITOS LTDA",
+     "processo": "ANM 890.218/1983",
+     "detalhe": "LO 89/2024",
+     "sha256": "8263511fdf661c258fb75452e7dac0bab88fcc438a6b3ab3d6afa507f4945045",
+     "bytes": 19579
+    },
+    {
+     "arquivo": "59_SULCAMAR_SUL_CAPIXABA_DE_MARMORES_LTDA__ANM_890_203_1981.ficha",
+     "empresa": "SULCAMAR SUL CAPIXABA DE MÁRMORES LTDA",
+     "processo": "ANM 890.203/1981",
+     "detalhe": "",
+     "sha256": "e63b87bf3a6ffabb8b8561333ee8a91e1b9bffe7e08edf097fce601c79dc1f25",
+     "bytes": 19542
+    },
+    {
+     "arquivo": "60_TOLEDO_IND_E_COMERCIO_DE_BRITAS_LTDA__ANM_896_502_2014.ficha",
+     "empresa": "Toledo Ind. e Comércio de Britas LTDA.",
+     "processo": "ANM 896.502/2014",
+     "detalhe": "",
+     "sha256": "e0b3a1078beff309a4bfbdac11d1ba8b338173a776598fc36b41fa309dad6d56",
+     "bytes": 13278
+    },
+    {
+     "arquivo": "61_TOLEDO_IND_E_COMERCIO_DE_BRITAS_LTDA__DNPM_831_791_2003.ficha",
+     "empresa": "TOLEDO IND. E COMÉRCIO DE BRITAS LTDA.",
+     "processo": "DNPM 831.791/2003",
+     "detalhe": "",
+     "sha256": "6e54fc5684f13674c9435a63fc18319f7f5aae78deb582ee38d9e2f740082524",
+     "bytes": 13707
+    },
+    {
+     "arquivo": "62_TRANSKL_TRANSPORTE_E_COMERCIO_LTDA__DNPM_896_082_2017.ficha",
+     "empresa": "TRANSKL TRANSPORTE E COMÉRCIO LTDA.",
+     "processo": "DNPM 896.082/2017",
+     "detalhe": "",
+     "sha256": "0aed9a2cf9d5239c98a3560fe8b901a3b73dec9129352634ef842f2670c7b0f7",
+     "bytes": 8400
+    },
+    {
+     "arquivo": "63_W_MARCON_LTDA__DNPM_896_117_2008.ficha",
+     "empresa": "W MARCON LTDA.",
+     "processo": "DNPM 896.117/2008",
+     "detalhe": "LMO 007/2025",
+     "sha256": "7452fb995bc0e193110e6d443d9db80dd65d3aec06764e4caf4fd2f695ab5831",
+     "bytes": 8319
+    },
+    {
+     "arquivo": "64_LUKEN_ANM_896_147_2018.ficha",
+     "empresa": "LUKEN MINERAÇÃO LTDA.",
+     "processo": "ANM 896.147/2018",
+     "detalhe": "",
+     "sha256": "9e48e450987a1c7b2e262219d12de3bba29c8e7732455c7386cc630fc22024c8",
+     "bytes": 8536
+    },
+    {
+     "arquivo": "65_CINZA_CASTELO_ANM_890_158_1986.ficha",
+     "empresa": "CINZA CASTELO ROCHAS LTDA",
+     "processo": "ANM 890.158/1986 / IEMA 90489896",
+     "detalhe": "LO 170/2023",
+     "sha256": "172a2263c8a87be4eedca67727ad89a873177f26fcc93fa5c9fe42f5d791ec84",
+     "bytes": 19698
+    },
+    {
+     "arquivo": "66_MFB_INDUSTRIA_DE_MINERAIS_LTDA__ANM_824_334_1972_CALCARIO.ficha",
+     "empresa": "MFB INDUSTRIA DE MINERAIS LTDA",
+     "processo": "ANM 824.334/1972",
+     "detalhe": "",
+     "sha256": "334361111f27f8943ac6f566b2ffc9d8a02bcb042fdb6c7bd9838ba6b3d18822",
+     "bytes": 19347
+    }
+   ]
+  }
+ ]
+}

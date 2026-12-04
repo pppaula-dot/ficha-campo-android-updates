@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.1",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "ctrnv_iema_24838721_lo_266_2014_20261002",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA AMBIENTAL",
+  "revision": "conversao-2026-10-02-r02",
+  "profile": "ACOMPANHAMENTO_AMBIENTAL_LIVRE",
+  "source": {
+    "filename": "CTRNV-FICHA DE ORIENTAÇÃO TÉCNICA.doc",
+    "sha256": "06559536f7902a4f057f37a275a8eda1e51b4c0026a3145f835740909f02472c",
+    "conversion_basis": "documento-fonte enviado pela usuária"
+  },
+  "enterprise": {
+    "company": "CTR - Centro de Tratamento de Resíduos de Nova Venécia S/A",
+    "locality": "",
+    "municipality": "",
+    "processes": [
+      {
+        "type": "IEMA",
+        "number": "24838721"
+      }
+    ],
+    "license": "L.O. nº 266/2014",
+    "utm": "",
+    "substance": "",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ctr_1",
+      "number": "1",
+      "title": "SITUAÇÃO DOS ACESSOS",
+      "items": [
+        {
+          "id": "ctr_1_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "ctr_2",
+      "number": "2",
+      "title": "CONTROLE OPERACIONAL E DISPOSIÇÃO DO RESÍDUO",
+      "items": [
+        {
+          "id": "ctr_2_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "ctr_3",
+      "number": "3",
+      "title": "DISPOSITIVOS DE CONTENÇÃO (TALUDES E DIQUES)",
+      "items": [
+        {
+          "id": "ctr_3_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "ctr_4",
+      "number": "4",
+      "title": "DISPOSITIVOS DE DRENAGEM",
+      "items": [
+        {
+          "id": "ctr_4_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "ctr_5",
+      "number": "5",
+      "title": "ANOTAÇÕES E COMENTÁRIOS GERAIS",
+      "items": [
+        {
+          "id": "ctr_5_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "responsavel_tecnico",
+      "label": "Responsável técnico",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido_1",
+      "label": "Recebido por",
+      "type": "signature_block"
+    },
+    {
+      "id": "eng_ambiental",
+      "label": "Engº Ambiental: Pedro Maia Sponchiado — CREA-ES 019457/D",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido_2",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ]
+}
