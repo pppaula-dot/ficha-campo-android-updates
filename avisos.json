@@ -1,8 +1,13 @@
 {
-  "versao": 3,
-  "atualizado": "2026-11-30",
+  "versao": 4,
+  "atualizado": "2026-12-04",
   "titulo": "Avisos e boas práticas",
   "itens": [
+    {
+      "icone": "📋",
+      "titulo": "Fichas atualizadas",
+      "texto": "O pacote de fichas foi atualizado (v13) e agora está separado em AMBIENTAL e MINERAÇÃO. Entrou a nova ficha ambiental da Pemagran (IEMA 0086/2025, L.O. 0347/2025). Baixe o pacote atualizado e importe a ficha nova no app."
+    },
     {
       "icone": "⚠️",
       "titulo": "Data da vistoria",
