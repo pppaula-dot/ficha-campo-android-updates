@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "31",
-  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v31/v31_instalador_acompanhamento.apk",
-  "sha256": "49a4faea2bc853b8967e44d0161d5f6f7e02c1922f9a012b32a4ee42233f3bf2",
-  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V31: botão Anexar documento (imagem, PDF, planilha e outros) ao lado de cada botão de foto, com as imagens aparecendo no relatório como fotos; assinatura com o dedo. Mantém tudo da V30."
+  "versionCode": 51,
+  "versionName": "32",
+  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v32/v32_instalador_acompanhamento.apk",
+  "sha256": "e24c1141fa35922fbfeed4269081c781120eac841977a853a582a3b018287d33",
+  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V32: botão Fichas disponíveis na tela inicial, com a lista de fichas Ambiental e Mineração (busca e importação com um toque; baixar a ficha precisa de internet). Mantém tudo da V31."
 }
