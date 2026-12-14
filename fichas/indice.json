@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-14",
  "grupos": [
   {
    "id": "ambiental",
@@ -579,6 +579,14 @@
      "detalhe": "",
      "sha256": "334361111f27f8943ac6f566b2ffc9d8a02bcb042fdb6c7bd9838ba6b3d18822",
      "bytes": 19347
+    },
+    {
+     "arquivo": "72_MINERACAO_ESPIRITO_SANTO_IEMA_169_2025_LAU_222_2025_D.ficha",
+     "empresa": "MINERAÇÃO ESPÍRITO SANTO LTDA.",
+     "processo": "IEMA 169/2025",
+     "detalhe": "LAU 222/2025-D — Atividade licenciada: Disposição de Estéreis",
+     "sha256": "7876d29d791a49c731330501223de61e9c7f72e3f468ae0d89e379c6d4b9dfcf",
+     "bytes": 2909
     }
    ]
   }

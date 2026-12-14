@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.1",
+  "file_type": "ficha_campo_importavel",
+  "template_id": "mineracao_espirito_santo_iema_169_2025_lau_222_2025_d_20261214",
+  "title": "FICHA DE ORIENTAÇÃO TÉCNICA AMBIENTAL",
+  "revision": "conversao-2026-12-14-r01",
+  "profile": "ACOMPANHAMENTO_AMBIENTAL_LIVRE",
+  "source": {
+    "filename": "FICHA DE ORIENTAÇÃO TÉCNICA - MES.doc",
+    "sha256": "e0fee31197abcb86b3bd43d4c7a7572792c1447c56dad0082f192da8cc2e95ed",
+    "conversion_basis": "documento-fonte enviado pela usuária; seções de registro livre"
+  },
+  "enterprise": {
+    "company": "MINERAÇÃO ESPÍRITO SANTO LTDA.",
+    "locality": "",
+    "municipality": "Cachoeiro de Itapemirim/ES",
+    "processes": [
+      {
+        "type": "IEMA",
+        "number": "169/2025"
+      }
+    ],
+    "license": "LAU 222/2025-D — Atividade licenciada: Disposição de Estéreis",
+    "utm": "279.974 / 7.706.811",
+    "substance": "",
+    "front": ""
+  },
+  "visit_header_fields": [
+    {
+      "id": "date",
+      "label": "Data",
+      "type": "date"
+    },
+    {
+      "id": "responsible",
+      "label": "Responsável",
+      "type": "text"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mes_1",
+      "number": "1",
+      "title": "SITUAÇÃO DOS ACESSOS",
+      "items": [
+        {
+          "id": "mes_1_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "mes_2",
+      "number": "2",
+      "title": "CONTROLE OPERACIONAL E DISPOSIÇÃO DE ESTÉREIS",
+      "items": [
+        {
+          "id": "mes_2_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "mes_3",
+      "number": "3",
+      "title": "DISPOSITIVOS DE CONTENÇÃO",
+      "items": [
+        {
+          "id": "mes_3_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "mes_4",
+      "number": "4",
+      "title": "DISPOSITIVOS DE DRENAGEM",
+      "items": [
+        {
+          "id": "mes_4_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "mes_5",
+      "number": "5",
+      "title": "SINALIZAÇÃO",
+      "items": [
+        {
+          "id": "mes_5_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    },
+    {
+      "id": "mes_6",
+      "number": "6",
+      "title": "ANOTAÇÕES E COMENTÁRIOS GERAIS",
+      "items": [
+        {
+          "id": "mes_6_obs",
+          "label": "Registro de campo",
+          "type": "long_text"
+        }
+      ]
+    }
+  ],
+  "signatures": [
+    {
+      "id": "eng_minas",
+      "label": "Engº Minas: Neumar José Rodrigues — CREA-MG 82310/D",
+      "type": "signature_block"
+    },
+    {
+      "id": "recebido_1",
+      "label": "Recebido por",
+      "type": "signature_block"
+    }
+  ]
+}
