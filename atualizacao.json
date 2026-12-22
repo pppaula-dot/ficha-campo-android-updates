@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "34",
-  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v34/v34_instalador_acompanhamento.apk",
-  "sha256": "728d788a88c1ffc019ba972ce60351825f4898d45bbdf7537755c8341492ad5a",
-  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V34: relatório também em Word (.docx editável), novo layout do PDF igual à ficha de papel, e correção de texto (básica na hora e botão Corrigir com internet). Mantém tudo da V33 e anteriores."
+  "versionCode": 58,
+  "versionName": "35",
+  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v35/v35_instalador_acompanhamento.apk",
+  "sha256": "b155155f0a03d43f155646fbba2475fe897adffa5cef6d3a92d69947882acc59",
+  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V35: botão Corrigir a ficha toda (correção de todos os textos de uma vez; revisão completa com internet, básica sem internet). Mantém tudo da V34."
 }
