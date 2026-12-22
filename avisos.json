@@ -1,8 +1,13 @@
 {
-  "versao": 5,
-  "atualizado": "2026-12-05",
+  "versao": 6,
+  "atualizado": "2026-12-22",
   "titulo": "Avisos e boas práticas",
   "itens": [
+    {
+      "icone": "💡",
+      "titulo": "Novidades da versão 34",
+      "texto": "1) Relatório também em Word: em Relatórios, escolha o formato Word e edite o texto no computador. 2) O PDF agora segue o layout da ficha de papel. 3) Correção de texto: o app corrige os erros comuns na hora (também no ditado) e, em cada campo de texto, o botão Corrigir faz a revisão completa. O botão precisa de internet; sem internet ele corrige só o básico. O texto é enviado a um serviço de correção apenas quando você toca no botão."
+    },
     {
       "icone": "⚠️",
       "titulo": "Fichas pela lista do app",
