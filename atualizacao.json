@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "32",
-  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v32/v32_instalador_acompanhamento.apk",
-  "sha256": "e24c1141fa35922fbfeed4269081c781120eac841977a853a582a3b018287d33",
-  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V32: botão Fichas disponíveis na tela inicial, com a lista de fichas Ambiental e Mineração (busca e importação com um toque; baixar a ficha precisa de internet). Mantém tudo da V31."
+  "versionCode": 56,
+  "versionName": "34",
+  "apkUrl": "https://github.com/pppaula-dot/ficha-campo-android-updates/releases/download/v34/v34_instalador_acompanhamento.apk",
+  "sha256": "728d788a88c1ffc019ba972ce60351825f4898d45bbdf7537755c8341492ad5a",
+  "notes": "Atualização do Ficha Campo - ACOMPANHAMENTO V34: relatório também em Word (.docx editável), novo layout do PDF igual à ficha de papel, e correção de texto (básica na hora e botão Corrigir com internet). Mantém tudo da V33 e anteriores."
 }
