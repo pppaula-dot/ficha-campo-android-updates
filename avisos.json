@@ -1,8 +1,13 @@
 {
-  "versao": 6,
+  "versao": 7,
   "atualizado": "2026-12-22",
   "titulo": "Avisos e boas práticas",
   "itens": [
+    {
+      "icone": "💡",
+      "titulo": "Novo: Corrigir a ficha toda",
+      "texto": "Na tela principal da ficha, no cartão Relatórios, o botão Corrigir a ficha toda revisa todos os textos de uma vez, antes de gerar o relatório. Com internet faz a revisão completa de português; sem internet corrige só o básico. Se não gostar, toque em Desfazer. O texto é enviado a um serviço de correção apenas quando você toca no botão."
+    },
     {
       "icone": "💡",
       "titulo": "Novidades da versão 34",
